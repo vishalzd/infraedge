@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Free Infrastructure Audit – 7-Day Assessment | InfraEdge</title>
+    <meta name="description" content="Get a comprehensive 7-day infrastructure audit. We audit CI/CD, Kubernetes, security, monitoring, cloud costs. Deliverable: prioritized roadmap with specific recommendations.">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        navy: '#0F172A',
+                        'navy-light': '#1E293B',
+                        'blue-primary': '#3B82F6',
+                        'emerald-primary': '#10B981',
+                        'slate-bg': '#F8FAFC',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+</head>
+<body class="font-sans antialiased bg-white text-gray-900">
+
+    <!-- Header -->
+    <header id="header" class="fixed top-0 left-0 right-0 bg-white z-50 transition-shadow duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <a href="index.html" class="flex items-center space-x-2">
+                    <div class="w-10 h-10 bg-gradient-to-br from-blue-primary to-emerald-primary rounded-lg flex items-center justify-center">
+                        <i class="fas fa-cube text-white text-xl"></i>
+                    </div>
+                    <span class="text-2xl font-bold text-navy">InfraEdge</span>
+                </a>
+
+                <nav class="hidden lg:flex items-center space-x-8">
+                    <a href="index.html" class="text-gray-600 hover:text-blue-primary transition-colors">Home</a>
+                    <a href="services.html" class="text-gray-600 hover:text-blue-primary transition-colors">Services</a>
+                    <a href="case-studies.html" class="text-gray-600 hover:text-blue-primary transition-colors">Case Studies</a>
+                    <a href="about.html" class="text-gray-600 hover:text-blue-primary transition-colors">About</a>
+                    <a href="contact.html" class="text-gray-600 hover:text-blue-primary transition-colors">Contact</a>
+                    <a href="faq.html" class="text-gray-600 hover:text-blue-primary transition-colors">FAQ</a>
+                </nav>
+
+                <a href="#audit-form" class="hidden lg:inline-flex items-center px-6 py-3 bg-gradient-to-r from-navy to-blue-primary text-white font-semibold rounded-lg hover:scale-105 transition-transform duration-300 shadow-lg">
+                    Get Started
+                </a>
+
+                <button id="mobile-menu-btn" class="lg:hidden text-navy text-2xl">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+
+        <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-gray-200">
+            <div class="px-4 py-4 space-y-4">
+                <a href="index.html" class="block text-gray-600 py-2">Home</a>
+                <a href="services.html" class="block text-gray-600 py-2">Services</a>
+                <a href="case-studies.html" class="block text-gray-600 py-2">Case Studies</a>
+                <a href="about.html" class="block text-gray-600 py-2">About</a>
+                <a href="contact.html" class="block text-gray-600 py-2">Contact</a>
+                <a href="faq.html" class="block text-gray-600 py-2">FAQ</a>
+                <a href="#audit-form" class="block bg-gradient-to-r from-navy to-blue-primary text-white font-semibold rounded-lg px-6 py-3 text-center mt-4">
+                    Get Started
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="pt-32 pb-20 bg-gradient-to-br from-navy via-navy-light to-navy text-white relative overflow-hidden">
+        <div class="absolute inset-0 opacity-10">
+            <div class="absolute top-20 left-20 w-64 h-64 bg-blue-primary rounded-full blur-3xl"></div>
+            <div class="absolute bottom-20 right-20 w-96 h-96 bg-emerald-primary rounded-full blur-3xl"></div>
+        </div>
+        
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+            <div class="max-w-3xl mx-auto text-center">
+                <div class="inline-flex items-center space-x-2 bg-white/10 backdrop-blur-sm px-4 py-2 rounded-full mb-6">
+                    <span class="w-2 h-2 bg-emerald-primary rounded-full animate-pulse"></span>
+                    <span class="text-sm font-medium">7-Day Comprehensive Assessment</span>
+                </div>
+                
+                <h1 class="text-5xl lg:text-6xl font-bold mb-6" style="letter-spacing: -0.5px;">
+                    Free Infrastructure Audit
+                </h1>
+                
+                <p class="text-xl text-gray-300 mb-8 leading-relaxed">
+                    We audit your CI/CD, Kubernetes, security, monitoring, and cloud costs. Deliverable: prioritized roadmap with quantified improvement opportunities.
+                </p>
+                
+                <div class="flex flex-col sm:flex-row gap-4 justify-center mb-12">
+                    <a href="#audit-form" class="inline-flex items-center justify-center px-8 py-4 bg-gradient-to-r from-emerald-primary to-blue-primary text-white font-bold rounded-lg hover:scale-105 transition-transform duration-300 shadow-xl">
+                        Request Your Audit
+                        <i class="fas fa-arrow-down ml-2"></i>
+                    </a>
+                    <a href="case-studies.html" class="inline-flex items-center justify-center px-8 py-4 bg-white/10 backdrop-blur-sm text-white font-semibold rounded-lg hover:bg-white/20 transition-colors duration-300 border border-white/20">
+                        View Results
+                        <i class="fas fa-chart-line ml-2"></i>
+                    </a>
+                </div>
+                
+                <div class="grid grid-cols-3 gap-8 max-w-2xl mx-auto">
+                    <div>
+                        <div class="text-3xl font-bold mb-2">7-10 Days</div>
+                        <div class="text-sm text-gray-400">Delivery Time</div>
+                    </div>
+                    <div>
+                        <div class="text-3xl font-bold mb-2">Custom</div>
+                        <div class="text-sm text-gray-400">Pricing</div>
+                    </div>
+                    <div>
+                        <div class="text-3xl font-bold mb-2">5 Areas</div>
+                        <div class="text-sm text-gray-400">Audited</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- What's Included -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-navy mb-4">What's Included in the Audit</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Comprehensive assessment across 5 critical infrastructure areas
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-gradient-to-br from-slate-bg to-white rounded-2xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 border border-gray-100">
+                    <div class="w-16 h-16 bg-gradient-to-br from-blue-500 to-blue-600 rounded-xl flex items-center justify-center mb-6 shadow-lg">
+                        <i class="fas fa-code-branch text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-navy mb-3">CI/CD Pipeline Analysis</h3>
+                    <p class="text-gray-600 mb-4 text-sm leading-relaxed">
+                        We analyze deployment frequency, success rate, rollback capability, testing coverage, and identify automation opportunities.
+                    </p>
+                    <ul class="space-y-2 text-sm text-gray-600">
+                        <li class="flex items-start space-x-2">
+                            <i class="fas fa-check text-emerald-primary mt-1"></i>
+                            <span>Deployment process review</span>
+                        </li>
+                        <li class="flex items-start space-x-2">
+                            <i class="fas fa-check text-emerald-primary mt-1"></i>
+                            <span>Automated testing gaps</span>
+                        </li>
+                        <li class="flex items-start space-x-2">
+                            <i class="fas fa-check text-emerald-primary mt-1"></i>
+                            <span>Rollback procedures</span>
+                        </li>
+                    </ul>
+                </div>
+                
+                <div class="bg-gradient-to-br from-slate-bg to-white rounded-2xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 border border-gray-100">
+                    <div class="w-16 h-16 bg-gradient-to-br from-purple-500 to-purple-600 rounded-xl flex items-center justify-center mb-6 shadow-lg">
+                        <i class="fas fa-dharmachakra text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-navy mb-3">Kubernetes Architecture</h3>
+                    <p class="text-gray-600 mb-4 text-sm leading-relaxed">
+                        We review pod configuration, resource limits, auto-scaling setup, cluster health, and identify optimization opportunities.
+                    </p>
+                    <ul class="space-y-2 text-sm text-gray-600">
+                        <li class="flex items-start space-x-2">
+                            <i class="fas fa-check text-emerald-primary mt-1"></i>
+                            <span>Resource allocation review</span>
+                        </li>
+                        <li class="flex items-start space-x-2">
+                            <i class="fas fa-check text-emerald-primary mt-1"></i>
+                            <span>Auto-scaling configuration</span>
+                        </li>
+                        <li class="flex items-start space-x-2">
+                            <i class="fas fa-check text-emerald-primary mt-1"></i>
+                            <span>Cluster health analysis</span>
+                        </li>
+                    </ul>
+                </div>
+                
+                <div class="bg-gradient-to-br from-slate-bg to-white rounded-2xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 border border-gray-100">
+                    <div class="w-16 h-16 bg-gradient-to-br from-red-500 to-red-600 rounded-xl flex items-center justify-center mb-6 shadow-lg">
+                        <i class="fas fa-shield-alt text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-navy mb-3">Security Assessment</h3>
+                    <p class="text-gray-600 mb-4 text-sm leading-relaxed">
+                        We audit RBAC policies, network policies, secrets management, vulnerability scanning, and identify security gaps.
+                    </p>
+                    <ul class="space-y-2 text-sm text-gray-600">
+                        <li class="flex items-start space-x-2">
+                            <i class="fas fa-check text-emerald-primary mt-1"></i>
+                            <span>RBAC and permissions audit</span>
+                        </li>
+                        <li class="flex items-start space-x-2">
+                            <i class="fas fa-check text-emerald-primary mt-1"></i>
+                            <span>Secrets management review</span>
+                        </li>
+                        <li class="flex items-start space-x-2">
+                            <i class="fas fa-check text-emerald-primary mt-1"></i>
+                            <span>Vulnerability scan results</span>
+                        </li>
+                    </ul>
+                </div>
+                
+                <div class="bg-gradient-to-br from-slate-bg to-white rounded-2xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 border border-gray-100">
+                    <div class="w-16 h-16 bg-gradient-to-br from-orange-500 to-orange-600 rounded-xl flex items-center justify-center mb-6 shadow-lg">
+                        <i class="fas fa-chart-area text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-navy mb-3">Monitoring & Observability</h3>
+                    <p class="text-gray-600 mb-4 text-sm leading-relaxed">
+                        We assess metrics coverage, alerting strategy, logging infrastructure, distributed tracing, and identify blind spots.
+                    </p>
+                    <ul class="space-y-2 text-sm text-gray-600">
+                        <li class="flex items-start space-x-2">
+                            <i class="fas fa-check text-emerald-primary mt-1"></i>
+                            <span>Metrics and dashboards</span>
+                        </li>
+                        <li class="flex items-start space-x-2">
+                            <i class="fas fa-check text-emerald-primary mt-1"></i>
+                            <span>Alert coverage and SLOs</span>
+                        </li>
+                        <li class="flex items-start space-x-2">
+                            <i class="fas fa-check text-emerald-primary mt-1"></i>
+                            <span>Logging and tracing setup</span>
+                        </li>
+                    </ul>
+                </div>
+                
+                <div class="bg-gradient-to-br from-slate-bg to-white rounded-2xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 border border-gray-100">
+                    <div class="w-16 h-16 bg-gradient-to-br from-yellow-500 to-yellow-600 rounded-xl flex items-center justify-center mb-6 shadow-lg">
+                        <i class="fas fa-dollar-sign text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-navy mb-3">Cloud Cost Analysis</h3>
+                    <p class="text-gray-600 mb-4 text-sm leading-relaxed">
+                        We identify idle resources, overprovisioning, reserved instance opportunities, auto-scaling gaps, and quantify savings.
+                    </p>
+                    <ul class="space-y-2 text-sm text-gray-600">
+                        <li class="flex items-start space-x-2">
+                            <i class="fas fa-check text-emerald-primary mt-1"></i>
+                            <span>Cost breakdown analysis</span>
+                        </li>
+                        <li class="flex items-start space-x-2">
+                            <i class="fas fa-check text-emerald-primary mt-1"></i>
+                            <span>Waste identification</span>
+                        </li>
+                        <li class="flex items-start space-x-2">
+                            <i class="fas fa-check text-emerald-primary mt-1"></i>
+                            <span>Optimization opportunities</span>
+                        </li>
+                    </ul>
+                </div>
+                
+                <div class="bg-gradient-to-br from-slate-bg to-white rounded-2xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 border border-gray-100">
+                    <div class="w-16 h-16 bg-gradient-to-br from-emerald-500 to-emerald-600 rounded-xl flex items-center justify-center mb-6 shadow-lg">
+                        <i class="fas fa-map-marked-alt text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-navy mb-3">Prioritized Roadmap</h3>
+                    <p class="text-gray-600 mb-4 text-sm leading-relaxed">
+                        We deliver action items ranked by impact, estimated effort, ROI, and provide implementation guidance.
+                    </p>
+                    <ul class="space-y-2 text-sm text-gray-600">
+                        <li class="flex items-start space-x-2">
+                            <i class="fas fa-check text-emerald-primary mt-1"></i>
+                            <span>Impact-ranked action items</span>
+                        </li>
+                        <li class="flex items-start space-x-2">
+                            <i class="fas fa-check text-emerald-primary mt-1"></i>
+                            <span>Effort estimates</span>
+                        </li>
+                        <li class="flex items-start space-x-2">
+                            <i class="fas fa-check text-emerald-primary mt-1"></i>
+                            <span>Implementation guidance</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process -->
+    <section class="py-20 bg-slate-bg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-navy mb-4">How the Audit Works</h2>
+                <p class="text-xl text-gray-600">Simple, transparent, no surprises</p>
+            </div>
+            
+            <div class="grid md:grid-cols-4 gap-8">
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-gradient-to-br from-blue-primary to-emerald-primary rounded-full flex items-center justify-center mx-auto mb-4 text-white text-2xl font-bold">
+                        1
+                    </div>
+                    <h3 class="text-xl font-semibold text-navy mb-2">Request Audit</h3>
+                    <p class="text-gray-600 text-sm">Fill out the form below. We'll schedule a kickoff call within 24 hours.</p>
+                </div>
+                
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-gradient-to-br from-blue-primary to-emerald-primary rounded-full flex items-center justify-center mx-auto mb-4 text-white text-2xl font-bold">
+                        2
+                    </div>
+                    <h3 class="text-xl font-semibold text-navy mb-2">Discovery (1-2 hours)</h3>
+                    <p class="text-gray-600 text-sm">We review your infrastructure, gather access, and understand your goals.</p>
+                </div>
+                
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-gradient-to-br from-blue-primary to-emerald-primary rounded-full flex items-center justify-center mx-auto mb-4 text-white text-2xl font-bold">
+                        3
+                    </div>
+                    <h3 class="text-xl font-semibold text-navy mb-2">Analysis (5-7 days)</h3>
+                    <p class="text-gray-600 text-sm">We audit your setup across all 5 areas and create a detailed report.</p>
+                </div>
+                
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-gradient-to-br from-blue-primary to-emerald-primary rounded-full flex items-center justify-center mx-auto mb-4 text-white text-2xl font-bold">
+                        4
+                    </div>
+                    <h3 class="text-xl font-semibold text-navy mb-2">Presentation (1 hour)</h3>
+                    <p class="text-gray-600 text-sm">We present findings, roadmap, and answer your questions. You own the deliverable.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Audit Request Form -->
+    <section id="audit-form" class="py-20 bg-white">
+        <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold text-navy mb-4">Request Your Free Audit</h2>
+                <p class="text-xl text-gray-600">
+                    Complete the form below and we'll contact you within 24 hours
+                </p>
+            </div>
+            
+            <div class="bg-gradient-to-br from-slate-bg to-white rounded-2xl p-8 shadow-xl">
+                <form id="audit-form-element" class="space-y-6">
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div>
+                            <label for="full_name" class="block text-sm font-semibold text-navy mb-2">Full Name *</label>
+                            <input type="text" id="full_name" name="full_name" required 
+                                   class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-primary focus:border-blue-primary transition-all"
+                                   placeholder="John Doe">
+                        </div>
+                        
+                        <div>
+                            <label for="email" class="block text-sm font-semibold text-navy mb-2">Email Address *</label>
+                            <input type="email" id="email" name="email" required 
+                                   class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-primary focus:border-blue-primary transition-all"
+                                   placeholder="john@company.com">
+                        </div>
+                    </div>
+                    
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div>
+                            <label for="company" class="block text-sm font-semibold text-navy mb-2">Company Name *</label>
+                            <input type="text" id="company" name="company" required 
+                                   class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-primary focus:border-blue-primary transition-all"
+                                   placeholder="Acme Inc.">
+                        </div>
+                        
+                        <div>
+                            <label for="team_size" class="block text-sm font-semibold text-navy mb-2">Team Size</label>
+                            <select id="team_size" name="team_size" 
+                                    class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-primary focus:border-blue-primary transition-all">
+                                <option value="">Select team size</option>
+                                <option value="1-10">1-10 engineers</option>
+                                <option value="11-25">11-25 engineers</option>
+                                <option value="26-50">26-50 engineers</option>
+                                <option value="50+">50+ engineers</option>
+                            </select>
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <label class="block text-sm font-semibold text-navy mb-2">Current Cloud Provider</label>
+                        <div class="grid grid-cols-2 md:grid-cols-3 gap-3">
+                            <label class="flex items-center space-x-2 cursor-pointer">
+                                <input type="checkbox" name="cloud_provider" value="AWS" class="w-5 h-5 text-blue-primary border-gray-300 rounded focus:ring-blue-primary">
+                                <span class="text-gray-700">AWS</span>
+                            </label>
+                            <label class="flex items-center space-x-2 cursor-pointer">
+                                <input type="checkbox" name="cloud_provider" value="Azure" class="w-5 h-5 text-blue-primary border-gray-300 rounded focus:ring-blue-primary">
+                                <span class="text-gray-700">Azure</span>
+                            </label>
+                            <label class="flex items-center space-x-2 cursor-pointer">
+                                <input type="checkbox" name="cloud_provider" value="GCP" class="w-5 h-5 text-blue-primary border-gray-300 rounded focus:ring-blue-primary">
+                                <span class="text-gray-700">GCP</span>
+                            </label>
+                            <label class="flex items-center space-x-2 cursor-pointer">
+                                <input type="checkbox" name="cloud_provider" value="Multi-cloud" class="w-5 h-5 text-blue-primary border-gray-300 rounded focus:ring-blue-primary">
+                                <span class="text-gray-700">Multi-cloud</span>
+                            </label>
+                            <label class="flex items-center space-x-2 cursor-pointer">
+                                <input type="checkbox" name="cloud_provider" value="Not yet" class="w-5 h-5 text-blue-primary border-gray-300 rounded focus:ring-blue-primary">
+                                <span class="text-gray-700">Not yet on cloud</span>
+                            </label>
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <label for="challenge" class="block text-sm font-semibold text-navy mb-2">Biggest Infrastructure Challenge *</label>
+                        <textarea id="challenge" name="challenge" required rows="4" 
+                                  class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-primary focus:border-blue-primary transition-all"
+                                  placeholder="Tell us about your main infrastructure pain points..."></textarea>
+                    </div>
+                    
+                    <div>
+                        <label for="best_time" class="block text-sm font-semibold text-navy mb-2">Best time to call?</label>
+                        <select id="best_time" name="best_time" 
+                                class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-primary focus:border-blue-primary transition-all">
+                            <option value="">Select timeframe</option>
+                            <option value="This week">This week</option>
+                            <option value="Next week">Next week</option>
+                            <option value="Next month">Next month</option>
+                        </select>
+                    </div>
+                    
+                    <div>
+                        <label class="flex items-start space-x-3 cursor-pointer">
+                            <input type="checkbox" name="opt_in" class="w-5 h-5 text-blue-primary border-gray-300 rounded focus:ring-blue-primary mt-1">
+                            <span class="text-sm text-gray-600">I agree to receive occasional infrastructure tips and updates from InfraEdge</span>
+                        </label>
+                    </div>
+                    
+                    <button type="submit" class="w-full bg-gradient-to-r from-navy to-blue-primary text-white font-bold py-4 rounded-lg hover:scale-105 transition-transform duration-300 shadow-lg">
+                        Request Free Audit <i class="fas fa-arrow-right ml-2"></i>
+                    </button>
+                    
+                    <p class="text-sm text-gray-500 text-center">
+                        Response within 24 hours • No credit card required • Custom pricing based on scope
+                    </p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trust Indicators -->
+    <section class="py-16 bg-slate-bg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="text-center">
+                    <div class="text-5xl font-bold text-navy mb-2">50+</div>
+                    <p class="text-gray-600">Startups Audited</p>
+                </div>
+                <div class="text-center">
+                    <div class="text-5xl font-bold text-navy mb-2">38%</div>
+                    <p class="text-gray-600">Average Cost Savings Found</p>
+                </div>
+                <div class="text-center">
+                    <div class="text-5xl font-bold text-navy mb-2">7 Days</div>
+                    <p class="text-gray-600">Average Delivery Time</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-navy text-gray-300 py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
+                <div>
+                    <div class="flex items-center space-x-2 mb-6">
+                        <div class="w-10 h-10 bg-gradient-to-br from-blue-primary to-emerald-primary rounded-lg flex items-center justify-center">
+                            <i class="fas fa-cube text-white text-xl"></i>
+                        </div>
+                        <span class="text-2xl font-bold text-white">InfraEdge</span>
+                    </div>
+                    <p class="text-sm mb-6">Infrastructure engineering for startups scaling from Seed to Series B.</p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors"><i class="fab fa-linkedin text-xl"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors"><i class="fab fa-github text-xl"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors"><i class="fab fa-twitter text-xl"></i></a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h3 class="text-white font-semibold mb-4">Services</h3>
+                    <ul class="space-y-3 text-sm">
+                        <li><a href="audit.html" class="hover:text-white transition-colors">Infrastructure Audit</a></li>
+                        <li><a href="services.html#devops-setup" class="hover:text-white transition-colors">DevOps Setup</a></li>
+                        <li><a href="managed-devops.html" class="hover:text-white transition-colors">Managed DevOps</a></li>
+                        <li><a href="services.html#devsecops" class="hover:text-white transition-colors">DevSecOps</a></li>
+                        <li><a href="services.html#cost-optimization" class="hover:text-white transition-colors">Cloud Cost Optimization</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="text-white font-semibold mb-4">Company</h3>
+                    <ul class="space-y-3 text-sm">
+                        <li><a href="about.html" class="hover:text-white transition-colors">About</a></li>
+                        <li><a href="case-studies.html" class="hover:text-white transition-colors">Case Studies</a></li>
+                        <li><a href="contact.html" class="hover:text-white transition-colors">Contact</a></li>
+                        <li><a href="faq.html" class="hover:text-white transition-colors">FAQ</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="text-white font-semibold mb-4">Legal & Contact</h3>
+                    <ul class="space-y-3 text-sm">
+                        <li><a href="#" class="hover:text-white transition-colors">Privacy Policy</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Terms of Service</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Security Policy</a></li>
+                        <li class="pt-2"><a href="mailto:support@infraedge.io" class="text-blue-primary hover:text-emerald-primary transition-colors">support@infraedge.io</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-700 pt-8 text-sm text-center text-gray-400">
+                <p>&copy; 2026 InfraEdge. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script>
+        // Form submission for audit-specific form
+        document.getElementById('audit-form-element').addEventListener('submit', handleFormSubmit);
+    </script>
+</body>
+</html>

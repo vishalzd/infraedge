@@ -1,0 +1,557 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About – Infrastructure Engineers Who've Scaled the Cloud | InfraEdge</title>
+    <meta name="description" content="20+ years enterprise operations experience. We've scaled systems from 0 to billions of requests. Meet the team behind InfraEdge infrastructure engineering.">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        navy: '#0F172A',
+                        'navy-light': '#1E293B',
+                        'blue-primary': '#3B82F6',
+                        'emerald-primary': '#10B981',
+                        'slate-bg': '#F8FAFC',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+</head>
+<body class="font-sans antialiased bg-white text-gray-900">
+
+    <!-- Header -->
+    <header id="header" class="fixed top-0 left-0 right-0 bg-white z-50 transition-shadow duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <a href="index.html" class="flex items-center space-x-2">
+                    <div class="w-10 h-10 bg-gradient-to-br from-blue-primary to-emerald-primary rounded-lg flex items-center justify-center">
+                        <i class="fas fa-cube text-white text-xl"></i>
+                    </div>
+                    <span class="text-2xl font-bold text-navy">InfraEdge</span>
+                </a>
+
+                <nav class="hidden lg:flex items-center space-x-8">
+                    <a href="index.html" class="text-gray-600 hover:text-blue-primary transition-colors">Home</a>
+                    <a href="services.html" class="text-gray-600 hover:text-blue-primary transition-colors">Services</a>
+                    <a href="case-studies.html" class="text-gray-600 hover:text-blue-primary transition-colors">Case Studies</a>
+                    <a href="about.html" class="text-navy font-medium hover:text-blue-primary transition-colors">About</a>
+                    <a href="contact.html" class="text-gray-600 hover:text-blue-primary transition-colors">Contact</a>
+                    <a href="faq.html" class="text-gray-600 hover:text-blue-primary transition-colors">FAQ</a>
+                </nav>
+
+                <a href="audit.html" class="hidden lg:inline-flex items-center px-6 py-3 bg-gradient-to-r from-navy to-blue-primary text-white font-semibold rounded-lg hover:scale-105 transition-transform duration-300 shadow-lg">
+                    Book Free Audit
+                </a>
+
+                <button id="mobile-menu-btn" class="lg:hidden text-navy text-2xl">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+
+        <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-gray-200">
+            <div class="px-4 py-4 space-y-4">
+                <a href="index.html" class="block text-gray-600 py-2">Home</a>
+                <a href="services.html" class="block text-gray-600 py-2">Services</a>
+                <a href="case-studies.html" class="block text-gray-600 py-2">Case Studies</a>
+                <a href="about.html" class="block text-navy font-medium py-2">About</a>
+                <a href="contact.html" class="block text-gray-600 py-2">Contact</a>
+                <a href="faq.html" class="block text-gray-600 py-2">FAQ</a>
+                <a href="audit.html" class="block bg-gradient-to-r from-navy to-blue-primary text-white font-semibold rounded-lg px-6 py-3 text-center mt-4">
+                    Book Free Audit
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <a href="audit.html" id="floating-cta" class="fixed bottom-8 right-8 bg-emerald-primary text-white px-6 py-4 rounded-full shadow-2xl hover:scale-110 transition-transform duration-300 z-40 hidden items-center space-x-2">
+        <i class="fas fa-calendar-check"></i>
+        <span class="font-semibold">Schedule Audit</span>
+    </a>
+
+    <!-- Hero -->
+    <section class="pt-32 pb-20 bg-gradient-to-br from-navy via-navy-light to-navy text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-3xl mx-auto text-center">
+                <h1 class="text-5xl lg:text-6xl font-bold mb-6" style="letter-spacing: -0.5px;">
+                    Infrastructure Engineers Who've Scaled the Cloud
+                </h1>
+                <p class="text-xl text-gray-300 mb-8">
+                    20+ years enterprise operations experience. We've scaled systems from 0 to billions of requests. Now we help startups do the same.
+                </p>
+                
+                <div class="flex flex-wrap justify-center gap-8 text-sm">
+                    <div class="flex items-center space-x-2">
+                        <i class="fas fa-building text-emerald-primary text-xl"></i>
+                        <span>50+ Startups Scaled</span>
+                    </div>
+                    <div class="flex items-center space-x-2">
+                        <i class="fas fa-calendar-alt text-emerald-primary text-xl"></i>
+                        <span>20+ Years Experience</span>
+                    </div>
+                    <div class="flex items-center space-x-2">
+                        <i class="fas fa-shield-alt text-emerald-primary text-xl"></i>
+                        <span>SOC 2 Type II Certified</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Story -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h2 class="text-4xl font-bold text-navy mb-8">Our Story</h2>
+                    
+                    <div class="prose prose-lg max-w-none text-gray-600 leading-relaxed space-y-6">
+                        <p>
+                            We started because we saw the same problem over and over: startups were brilliant at building products, but infrastructure kept holding them back. Manual deployments. Outages at critical moments. Skyrocketing cloud bills. Engineering teams spending 30% of their time on infrastructure instead of features.
+                        </p>
+                        
+                        <p>
+                            We built this firm to solve that problem—not with generic IT consulting, but with specialized infrastructure engineering. We've spent the last 20+ years operating production systems at global scale. We've scaled trading platforms handling millions of transactions per second. We've managed Kubernetes clusters running AI/ML workloads processing terabytes of data daily. We've guided Fortune 500 companies through cloud migrations. We know infrastructure inside and out.
+                        </p>
+                        
+                        <p>
+                            Now we apply that expertise to help startups eliminate infrastructure as a bottleneck. We don't advise—we implement. We don't sell you software—we build your infrastructure. We don't just monitor—we operate 24/7. We're your infrastructure engineering team until you're ready to build your own.
+                        </p>
+                        
+                        <div class="bg-blue-50 border-l-4 border-blue-primary rounded-r-lg p-6 my-8">
+                            <p class="text-navy font-semibold text-xl italic">
+                                "Infrastructure shouldn't be what holds you back from achieving product-market fit and scaling. We eliminate that bottleneck."
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="space-y-6">
+                    <!-- Team working together -->
+                    <div class="rounded-2xl overflow-hidden shadow-xl">
+                        <img src="images/team-meeting.jpg" alt="InfraEdge team collaboration" class="w-full h-auto">
+                    </div>
+                    <div class="grid grid-cols-2 gap-6">
+                        <div class="rounded-xl overflow-hidden shadow-lg">
+                            <img src="images/developer-working.jpg" alt="DevOps engineer at work" class="w-full h-48 object-cover">
+                        </div>
+                        <div class="rounded-xl overflow-hidden shadow-lg">
+                            <img src="images/engineer-monitoring.jpg" alt="Monitoring infrastructure" class="w-full h-48 object-cover">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team -->
+    <section class="py-20 bg-slate-bg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-navy mb-4">Meet Our Team</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Enterprise-scale expertise with startup execution speed
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-12 mb-16">
+                <!-- Founder -->
+                <div class="bg-white rounded-2xl p-8 shadow-lg hover:shadow-xl transition-all duration-300">
+                    <div class="flex items-start space-x-6">
+                        <div class="w-24 h-24 bg-gradient-to-br from-blue-primary to-emerald-primary rounded-full flex items-center justify-center flex-shrink-0 text-white text-3xl font-bold">
+                            RK
+                        </div>
+                        <div class="flex-1">
+                            <h3 class="text-2xl font-bold text-navy mb-1">Rajesh Kumar</h3>
+                            <div class="text-blue-primary font-semibold mb-3">Founder & Lead Infrastructure Architect</div>
+                            <p class="text-gray-600 text-sm mb-4 leading-relaxed">
+                                20+ years enterprise operations | Scaled systems at Fortune 500 companies | Kubernetes expert | Multi-cloud specialist | Former infrastructure lead at global fintech handling $1B+ daily transactions
+                            </p>
+                            <div class="mb-4">
+                                <div class="text-sm font-semibold text-navy mb-2">Specialties:</div>
+                                <div class="flex flex-wrap gap-2">
+                                    <span class="px-3 py-1 bg-blue-100 text-blue-700 text-xs font-semibold rounded-full">Enterprise Reliability</span>
+                                    <span class="px-3 py-1 bg-emerald-100 text-emerald-700 text-xs font-semibold rounded-full">Multi-Region Architecture</span>
+                                    <span class="px-3 py-1 bg-purple-100 text-purple-700 text-xs font-semibold rounded-full">Kubernetes</span>
+                                </div>
+                            </div>
+                            <div class="text-sm text-gray-500">
+                                <i class="fas fa-graduation-cap mr-2"></i>BS Computer Science, IIT Delhi
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Senior DevOps Engineer -->
+                <div class="bg-white rounded-2xl p-8 shadow-lg hover:shadow-xl transition-all duration-300">
+                    <div class="flex items-start space-x-6">
+                        <div class="w-24 h-24 bg-gradient-to-br from-emerald-500 to-teal-500 rounded-full flex items-center justify-center flex-shrink-0 text-white text-3xl font-bold">
+                            AS
+                        </div>
+                        <div class="flex-1">
+                            <h3 class="text-2xl font-bold text-navy mb-1">Anita Sharma</h3>
+                            <div class="text-emerald-600 font-semibold mb-3">Senior DevOps Engineer</div>
+                            <p class="text-gray-600 text-sm mb-4 leading-relaxed">
+                                12+ years infrastructure | AWS Certified Solutions Architect Professional | Led DevOps teams at high-growth SaaS startups | Expert in CI/CD automation and cloud cost optimization
+                            </p>
+                            <div class="mb-4">
+                                <div class="text-sm font-semibold text-navy mb-2">Specialties:</div>
+                                <div class="flex flex-wrap gap-2">
+                                    <span class="px-3 py-1 bg-blue-100 text-blue-700 text-xs font-semibold rounded-full">CI/CD Automation</span>
+                                    <span class="px-3 py-1 bg-emerald-100 text-emerald-700 text-xs font-semibold">AWS Optimization</span>
+                                    <span class="px-3 py-1 bg-orange-100 text-orange-700 text-xs font-semibold rounded-full">Cost Reduction</span>
+                                </div>
+                            </div>
+                            <div class="text-sm text-gray-500">
+                                <i class="fas fa-graduation-cap mr-2"></i>BS Engineering, NIT Trichy
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Security Engineer -->
+                <div class="bg-white rounded-2xl p-8 shadow-lg hover:shadow-xl transition-all duration-300">
+                    <div class="flex items-start space-x-6">
+                        <div class="w-24 h-24 bg-gradient-to-br from-red-500 to-pink-500 rounded-full flex items-center justify-center flex-shrink-0 text-white text-3xl font-bold">
+                            VM
+                        </div>
+                        <div class="flex-1">
+                            <h3 class="text-2xl font-bold text-navy mb-1">Vikram Mehta</h3>
+                            <div class="text-red-600 font-semibold mb-3">Infrastructure Security Engineer</div>
+                            <p class="text-gray-600 text-sm mb-4 leading-relaxed">
+                                8+ years security | SOC 2 Type II, HIPAA, PCI-DSS compliance expert | Former security lead at healthcare tech | Specializes in DevSecOps and vulnerability management
+                            </p>
+                            <div class="mb-4">
+                                <div class="text-sm font-semibold text-navy mb-2">Specialties:</div>
+                                <div class="flex flex-wrap gap-2">
+                                    <span class="px-3 py-1 bg-red-100 text-red-700 text-xs font-semibold rounded-full">DevSecOps</span>
+                                    <span class="px-3 py-1 bg-purple-100 text-purple-700 text-xs font-semibold rounded-full">Compliance</span>
+                                    <span class="px-3 py-1 bg-blue-100 text-blue-700 text-xs font-semibold rounded-full">Pen Testing</span>
+                                </div>
+                            </div>
+                            <div class="text-sm text-gray-500">
+                                <i class="fas fa-graduation-cap mr-2"></i>BS Cybersecurity, BITS Pilani
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- SRE -->
+                <div class="bg-white rounded-2xl p-8 shadow-lg hover:shadow-xl transition-all duration-300">
+                    <div class="flex items-start space-x-6">
+                        <div class="w-24 h-24 bg-gradient-to-br from-purple-500 to-indigo-500 rounded-full flex items-center justify-center flex-shrink-0 text-white text-3xl font-bold">
+                            PD
+                        </div>
+                        <div class="flex-1">
+                            <h3 class="text-2xl font-bold text-navy mb-1">Priya Desai</h3>
+                            <div class="text-purple-600 font-semibold mb-3">Site Reliability Engineer</div>
+                            <p class="text-gray-600 text-sm mb-4 leading-relaxed">
+                                5+ years 24/7 on-call operations | Expert incident response | Monitoring and observability specialist | Built SRE practices at AI/ML startup processing 10M+ predictions/day
+                            </p>
+                            <div class="mb-4">
+                                <div class="text-sm font-semibold text-navy mb-2">Specialties:</div>
+                                <div class="flex flex-wrap gap-2">
+                                    <span class="px-3 py-1 bg-purple-100 text-purple-700 text-xs font-semibold rounded-full">Incident Response</span>
+                                    <span class="px-3 py-1 bg-orange-100 text-orange-700 text-xs font-semibold rounded-full">Monitoring</span>
+                                    <span class="px-3 py-1 bg-emerald-100 text-emerald-700 text-xs font-semibold rounded-full">SLO Engineering</span>
+                                </div>
+                            </div>
+                            <div class="text-sm text-gray-500">
+                                <i class="fas fa-graduation-cap mr-2"></i>BS Computer Science, IIIT Bangalore
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center bg-white rounded-2xl p-8 shadow-lg">
+                <p class="text-lg text-gray-700">
+                    Our team combines <span class="font-semibold text-navy">enterprise-scale operations experience</span> with <span class="font-semibold text-navy">startup execution speed</span>. We move fast but don't cut corners on reliability.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Startups Choose Us -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-navy mb-4">Why Startups Choose Us</h2>
+                <p class="text-xl text-gray-600">Not a generic IT agency. Specialized infrastructure engineering.</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-gradient-to-br from-blue-primary to-blue-600 rounded-xl flex items-center justify-center mx-auto mb-4 shadow-lg">
+                        <i class="fas fa-bullseye text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-navy mb-3">Specialized Expertise</h3>
+                    <p class="text-gray-600 text-sm">
+                        We only do infrastructure and DevOps. Not a general IT agency mixing DevOps with other services. Deep knowledge from 50+ projects.
+                    </p>
+                </div>
+                
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-gradient-to-br from-emerald-primary to-emerald-600 rounded-xl flex items-center justify-center mx-auto mb-4 shadow-lg">
+                        <i class="fas fa-rocket text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-navy mb-3">Startup Experience</h3>
+                    <p class="text-gray-600 text-sm">
+                        We've scaled startups from pre-launch to Series B+. We understand startup constraints: budget, speed, 5-50 person teams. Flexibility and pragmatism, not rigid consulting.
+                    </p>
+                </div>
+                
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-gradient-to-br from-purple-500 to-purple-600 rounded-xl flex items-center justify-center mx-auto mb-4 shadow-lg">
+                        <i class="fas fa-code text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-navy mb-3">Engineering-First</h3>
+                    <p class="text-gray-600 text-sm">
+                        We speak engineer language. No buzzwords or exaggerated claims. Measurable outcomes and transparent metrics. We debate trade-offs, not sell snake oil.
+                    </p>
+                </div>
+                
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-gradient-to-br from-orange-500 to-orange-600 rounded-xl flex items-center justify-center mx-auto mb-4 shadow-lg">
+                        <i class="fas fa-handshake text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-navy mb-3">Transparent Partnership</h3>
+                    <p class="text-gray-600 text-sm">
+                        Fixed pricing, no hidden costs. Clear engagement terms and timelines. Regular communication and reporting. You're not locked in—you can leave anytime.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Philosophy -->
+    <section class="py-20 bg-slate-bg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-navy mb-4">Our Delivery Philosophy</h2>
+                <p class="text-xl text-gray-600">How we approach every engagement</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-white rounded-xl p-8 shadow-sm hover:shadow-lg transition-all duration-300">
+                    <div class="flex items-center space-x-3 mb-4">
+                        <div class="w-10 h-10 bg-blue-100 rounded-lg flex items-center justify-center">
+                            <i class="fas fa-code-branch text-blue-primary text-xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-navy">Infrastructure as Code</h3>
+                    </div>
+                    <p class="text-gray-600 text-sm leading-relaxed">
+                        Everything is version-controlled, repeatable, and auditable. No manual snowflake servers. Code reviews and testing apply to infrastructure too.
+                    </p>
+                </div>
+                
+                <div class="bg-white rounded-xl p-8 shadow-sm hover:shadow-lg transition-all duration-300">
+                    <div class="flex items-center space-x-3 mb-4">
+                        <div class="w-10 h-10 bg-emerald-100 rounded-lg flex items-center justify-center">
+                            <i class="fas fa-robot text-emerald-primary text-xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-navy">Automation First</h3>
+                    </div>
+                    <p class="text-gray-600 text-sm leading-relaxed">
+                        We automate deployment, scaling, monitoring, and recovery. Humans only intervene when necessary. Boring is good—boring means reliable.
+                    </p>
+                </div>
+                
+                <div class="bg-white rounded-xl p-8 shadow-sm hover:shadow-lg transition-all duration-300">
+                    <div class="flex items-center space-x-3 mb-4">
+                        <div class="w-10 h-10 bg-red-100 rounded-lg flex items-center justify-center">
+                            <i class="fas fa-shield-alt text-red-500 text-xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-navy">Security by Default</h3>
+                    </div>
+                    <p class="text-gray-600 text-sm leading-relaxed">
+                        Security controls are built in from day one. Compliance is embedded, not bolted on. We assume compromise and design for resilience.
+                    </p>
+                </div>
+                
+                <div class="bg-white rounded-xl p-8 shadow-sm hover:shadow-lg transition-all duration-300">
+                    <div class="flex items-center space-x-3 mb-4">
+                        <div class="w-10 h-10 bg-purple-100 rounded-lg flex items-center justify-center">
+                            <i class="fas fa-chart-bar text-purple-600 text-xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-navy">Measurable Outcomes</h3>
+                    </div>
+                    <p class="text-gray-600 text-sm leading-relaxed">
+                        Every engagement produces quantified KPIs. We track uptime, deployment frequency, cost, and incident metrics. Not vanity metrics—business metrics.
+                    </p>
+                </div>
+                
+                <div class="bg-white rounded-xl p-8 shadow-sm hover:shadow-lg transition-all duration-300">
+                    <div class="flex items-center space-x-3 mb-4">
+                        <div class="w-10 h-10 bg-orange-100 rounded-lg flex items-center justify-center">
+                            <i class="fas fa-graduation-cap text-orange-600 text-xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-navy">Knowledge Transfer</h3>
+                    </div>
+                    <p class="text-gray-600 text-sm leading-relaxed">
+                        We don't want to be a permanent dependency. We train your team and document everything for long-term independence. Success = we make ourselves unnecessary.
+                    </p>
+                </div>
+                
+                <div class="bg-white rounded-xl p-8 shadow-sm hover:shadow-lg transition-all duration-300">
+                    <div class="flex items-center space-x-3 mb-4">
+                        <div class="w-10 h-10 bg-teal-100 rounded-lg flex items-center justify-center">
+                            <i class="fas fa-sync text-teal-600 text-xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-navy">Continuous Improvement</h3>
+                    </div>
+                    <p class="text-gray-600 text-sm leading-relaxed">
+                        Infrastructure isn't "done." We optimize monthly, plan quarterly, and evolve as your business scales. We learn from every deployment and incident.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-navy mb-4">Our Process</h2>
+                <p class="text-xl text-gray-600">Simple, predictable, transparent</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="relative">
+                    <div class="bg-gradient-to-br from-blue-50 to-emerald-50 rounded-2xl p-8 h-full">
+                        <div class="w-16 h-16 bg-gradient-to-br from-blue-primary to-emerald-primary rounded-full flex items-center justify-center mb-6 text-white text-2xl font-bold shadow-lg">
+                            1
+                        </div>
+                        <h3 class="text-2xl font-bold text-navy mb-3">Understand</h3>
+                        <p class="text-gray-600 mb-4">Audit your current infrastructure. Understand business goals and constraints. Identify gaps and opportunities.</p>
+                        <div class="text-sm text-gray-500 font-semibold">Timeline: 1-2 weeks</div>
+                    </div>
+                </div>
+                
+                <div class="relative">
+                    <div class="bg-gradient-to-br from-emerald-50 to-blue-50 rounded-2xl p-8 h-full">
+                        <div class="w-16 h-16 bg-gradient-to-br from-emerald-primary to-blue-primary rounded-full flex items-center justify-center mb-6 text-white text-2xl font-bold shadow-lg">
+                            2
+                        </div>
+                        <h3 class="text-2xl font-bold text-navy mb-3">Plan</h3>
+                        <p class="text-gray-600 mb-4">Design solution architecture. Estimate costs and effort. Define success metrics and SLAs. Get stakeholder alignment.</p>
+                        <div class="text-sm text-gray-500 font-semibold">Timeline: 1 week</div>
+                    </div>
+                </div>
+                
+                <div class="relative">
+                    <div class="bg-gradient-to-br from-purple-50 to-pink-50 rounded-2xl p-8 h-full">
+                        <div class="w-16 h-16 bg-gradient-to-br from-purple-600 to-pink-600 rounded-full flex items-center justify-center mb-6 text-white text-2xl font-bold shadow-lg">
+                            3
+                        </div>
+                        <h3 class="text-2xl font-bold text-navy mb-3">Execute</h3>
+                        <p class="text-gray-600 mb-4">Implement solution with your team. Test and validate thoroughly. Document all changes and decisions. Provide hands-on training.</p>
+                        <div class="text-sm text-gray-500 font-semibold">Timeline: 4-12 weeks</div>
+                    </div>
+                </div>
+                
+                <div class="relative">
+                    <div class="bg-gradient-to-br from-orange-50 to-yellow-50 rounded-2xl p-8 h-full">
+                        <div class="w-16 h-16 bg-gradient-to-br from-orange-600 to-yellow-600 rounded-full flex items-center justify-center mb-6 text-white text-2xl font-bold shadow-lg">
+                            4
+                        </div>
+                        <h3 class="text-2xl font-bold text-navy mb-3">Support</h3>
+                        <p class="text-gray-600 mb-4">Provide ongoing monitoring and support. Monthly optimization reviews. Quarterly planning and roadmaps. Evolve infrastructure with your business.</p>
+                        <div class="text-sm text-gray-500 font-semibold">Timeline: Ongoing (optional)</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="py-20 bg-gradient-to-br from-navy via-blue-900 to-navy-light text-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-4xl lg:text-5xl font-bold mb-6">Ready to Work With Us?</h2>
+            <p class="text-xl text-gray-300 mb-8">
+                Start with a free infrastructure audit. No obligations, just technical conversation.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="audit.html" class="inline-flex items-center justify-center px-8 py-4 bg-gradient-to-r from-emerald-primary to-blue-primary text-white font-bold rounded-lg hover:scale-105 transition-transform duration-300 shadow-xl">
+                    Get Free Audit <i class="fas fa-arrow-right ml-2"></i>
+                </a>
+                <a href="contact.html" class="inline-flex items-center justify-center px-8 py-4 bg-white/10 backdrop-blur-sm text-white font-semibold rounded-lg hover:bg-white/20 transition-colors duration-300 border border-white/20">
+                    Schedule a Call <i class="fas fa-calendar ml-2"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-navy text-gray-300 py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
+                <div>
+                    <div class="flex items-center space-x-2 mb-6">
+                        <div class="w-10 h-10 bg-gradient-to-br from-blue-primary to-emerald-primary rounded-lg flex items-center justify-center">
+                            <i class="fas fa-cube text-white text-xl"></i>
+                        </div>
+                        <span class="text-2xl font-bold text-white">InfraEdge</span>
+                    </div>
+                    <p class="text-sm mb-6">Infrastructure engineering for startups scaling from Seed to Series B.</p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors"><i class="fab fa-linkedin text-xl"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors"><i class="fab fa-github text-xl"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors"><i class="fab fa-twitter text-xl"></i></a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h3 class="text-white font-semibold mb-4">Services</h3>
+                    <ul class="space-y-3 text-sm">
+                        <li><a href="audit.html" class="hover:text-white transition-colors">Infrastructure Audit</a></li>
+                        <li><a href="services.html#devops-setup" class="hover:text-white transition-colors">DevOps Setup</a></li>
+                        <li><a href="managed-devops.html" class="hover:text-white transition-colors">Managed DevOps</a></li>
+                        <li><a href="services.html#devsecops" class="hover:text-white transition-colors">DevSecOps</a></li>
+                        <li><a href="services.html#cost-optimization" class="hover:text-white transition-colors">Cloud Cost Optimization</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="text-white font-semibold mb-4">Company</h3>
+                    <ul class="space-y-3 text-sm">
+                        <li><a href="about.html" class="hover:text-white transition-colors">About</a></li>
+                        <li><a href="case-studies.html" class="hover:text-white transition-colors">Case Studies</a></li>
+                        <li><a href="contact.html" class="hover:text-white transition-colors">Contact</a></li>
+                        <li><a href="faq.html" class="hover:text-white transition-colors">FAQ</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="text-white font-semibold mb-4">Legal & Contact</h3>
+                    <ul class="space-y-3 text-sm">
+                        <li><a href="#" class="hover:text-white transition-colors">Privacy Policy</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Terms of Service</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Security Policy</a></li>
+                        <li class="pt-2"><a href="mailto:support@infraedge.io" class="text-blue-primary hover:text-emerald-primary transition-colors">support@infraedge.io</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-700 pt-8 text-sm text-center text-gray-400">
+                <p>&copy; 2026 InfraEdge. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

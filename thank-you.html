@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thank You – We'll Contact You Soon | InfraEdge</title>
+    <meta name="description" content="Thank you for your interest in InfraEdge. We'll contact you within 24 hours to discuss your infrastructure needs.">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        navy: '#0F172A',
+                        'navy-light': '#1E293B',
+                        'blue-primary': '#3B82F6',
+                        'emerald-primary': '#10B981',
+                        'slate-bg': '#F8FAFC',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+</head>
+<body class="font-sans antialiased bg-gradient-to-br from-emerald-50 via-white to-blue-50 min-h-screen flex items-center justify-center">
+
+    <div class="max-w-2xl mx-auto px-4 py-20 text-center">
+        <!-- Success Icon -->
+        <div class="w-24 h-24 bg-gradient-to-br from-emerald-primary to-emerald-600 rounded-full flex items-center justify-center mx-auto mb-8 shadow-2xl">
+            <i class="fas fa-check text-white text-5xl"></i>
+        </div>
+        
+        <!-- Heading -->
+        <h1 class="text-5xl font-bold text-navy mb-6">Thank You!</h1>
+        <p class="text-2xl text-gray-700 mb-8">
+            We've received your message and will contact you within 24 hours.
+        </p>
+        
+        <!-- What's Next -->
+        <div class="bg-white rounded-2xl p-8 shadow-xl mb-8 text-left">
+            <h2 class="text-2xl font-bold text-navy mb-6 text-center">What Happens Next?</h2>
+            
+            <div class="space-y-6">
+                <div class="flex items-start space-x-4">
+                    <div class="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center flex-shrink-0">
+                        <span class="text-blue-primary font-bold text-xl">1</span>
+                    </div>
+                    <div>
+                        <h3 class="font-semibold text-navy mb-1">We Review Your Request</h3>
+                        <p class="text-gray-600 text-sm">Our team will analyze your infrastructure needs and prepare for our conversation.</p>
+                    </div>
+                </div>
+                
+                <div class="flex items-start space-x-4">
+                    <div class="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center flex-shrink-0">
+                        <span class="text-blue-primary font-bold text-xl">2</span>
+                    </div>
+                    <div>
+                        <h3 class="font-semibold text-navy mb-1">We'll Contact You</h3>
+                        <p class="text-gray-600 text-sm">Expect an email or call within 24 hours (Monday-Friday, business hours).</p>
+                    </div>
+                </div>
+                
+                <div class="flex items-start space-x-4">
+                    <div class="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center flex-shrink-0">
+                        <span class="text-blue-primary font-bold text-xl">3</span>
+                    </div>
+                    <div>
+                        <h3 class="font-semibold text-navy mb-1">Technical Discussion</h3>
+                        <p class="text-gray-600 text-sm">We'll have a 30-minute call to understand your challenges and explore solutions.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- While You Wait -->
+        <div class="bg-gradient-to-br from-slate-bg to-white rounded-2xl p-8 shadow-lg mb-8">
+            <h2 class="text-xl font-bold text-navy mb-4">While You Wait...</h2>
+            <div class="grid md:grid-cols-2 gap-4">
+                <a href="case-studies.html" class="flex items-center justify-center space-x-2 px-6 py-3 bg-white hover:bg-blue-50 text-navy font-semibold rounded-lg transition-colors border border-gray-200">
+                    <i class="fas fa-chart-line text-blue-primary"></i>
+                    <span>View Case Studies</span>
+                </a>
+                <a href="services.html" class="flex items-center justify-center space-x-2 px-6 py-3 bg-white hover:bg-blue-50 text-navy font-semibold rounded-lg transition-colors border border-gray-200">
+                    <i class="fas fa-cogs text-emerald-primary"></i>
+                    <span>Explore Services</span>
+                </a>
+            </div>
+        </div>
+        
+        <!-- CTA -->
+        <div class="space-y-4">
+            <a href="index.html" class="inline-flex items-center px-8 py-4 bg-gradient-to-r from-navy to-blue-primary text-white font-bold rounded-lg hover:scale-105 transition-transform duration-300 shadow-lg">
+                <i class="fas fa-home mr-2"></i>
+                Return to Homepage
+            </a>
+            
+            <p class="text-sm text-gray-500">
+                Questions? Email us at <a href="mailto:support@infraedge.io" class="text-blue-primary hover:underline">support@infraedge.io</a>
+            </p>
+        </div>
+    </div>
+
+    <script>
+        // Track thank you page view
+        console.log('Thank you page loaded - Lead captured successfully');
+    </script>
+</body>
+</html>

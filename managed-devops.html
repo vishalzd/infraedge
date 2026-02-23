@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>24/7 Managed DevOps – Infrastructure Operations | InfraEdge</title>
+    <meta name="description" content="24/7 managed DevOps operations. We handle deployments, incidents, monitoring, optimization. 99.5-99.99% uptime SLA. Standard, Premium, and Enterprise tiers available.">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        navy: '#0F172A',
+                        'navy-light': '#1E293B',
+                        'blue-primary': '#3B82F6',
+                        'emerald-primary': '#10B981',
+                        'slate-bg': '#F8FAFC',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+</head>
+<body class="font-sans antialiased bg-white text-gray-900">
+
+    <!-- Header -->
+    <header id="header" class="fixed top-0 left-0 right-0 bg-white z-50 transition-shadow duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <a href="index.html" class="flex items-center space-x-2">
+                    <div class="w-10 h-10 bg-gradient-to-br from-blue-primary to-emerald-primary rounded-lg flex items-center justify-center">
+                        <i class="fas fa-cube text-white text-xl"></i>
+                    </div>
+                    <span class="text-2xl font-bold text-navy">InfraEdge</span>
+                </a>
+
+                <nav class="hidden lg:flex items-center space-x-8">
+                    <a href="index.html" class="text-gray-600 hover:text-blue-primary transition-colors">Home</a>
+                    <a href="services.html" class="text-navy font-medium hover:text-blue-primary transition-colors">Services</a>
+                    <a href="case-studies.html" class="text-gray-600 hover:text-blue-primary transition-colors">Case Studies</a>
+                    <a href="about.html" class="text-gray-600 hover:text-blue-primary transition-colors">About</a>
+                    <a href="contact.html" class="text-gray-600 hover:text-blue-primary transition-colors">Contact</a>
+                    <a href="faq.html" class="text-gray-600 hover:text-blue-primary transition-colors">FAQ</a>
+                </nav>
+
+                <a href="contact.html" class="hidden lg:inline-flex items-center px-6 py-3 bg-gradient-to-r from-navy to-blue-primary text-white font-semibold rounded-lg hover:scale-105 transition-transform duration-300 shadow-lg">
+                    Get Started
+                </a>
+
+                <button id="mobile-menu-btn" class="lg:hidden text-navy text-2xl">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+
+        <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-gray-200">
+            <div class="px-4 py-4 space-y-4">
+                <a href="index.html" class="block text-gray-600 py-2">Home</a>
+                <a href="services.html" class="block text-navy font-medium py-2">Services</a>
+                <a href="case-studies.html" class="block text-gray-600 py-2">Case Studies</a>
+                <a href="about.html" class="block text-gray-600 py-2">About</a>
+                <a href="contact.html" class="block text-gray-600 py-2">Contact</a>
+                <a href="faq.html" class="block text-gray-600 py-2">FAQ</a>
+                <a href="contact.html" class="block bg-gradient-to-r from-navy to-blue-primary text-white font-semibold rounded-lg px-6 py-3 text-center mt-4">
+                    Get Started
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <a href="contact.html" id="floating-cta" class="fixed bottom-8 right-8 bg-emerald-primary text-white px-6 py-4 rounded-full shadow-2xl hover:scale-110 transition-transform duration-300 z-40 hidden items-center space-x-2">
+        <i class="fas fa-comments"></i>
+        <span class="font-semibold">Talk to Expert</span>
+    </a>
+
+    <!-- Hero -->
+    <section class="pt-32 pb-20 bg-gradient-to-br from-navy via-navy-light to-navy text-white relative overflow-hidden">
+        <div class="absolute inset-0 opacity-10">
+            <div class="absolute top-20 left-20 w-64 h-64 bg-blue-primary rounded-full blur-3xl"></div>
+            <div class="absolute bottom-20 right-20 w-96 h-96 bg-emerald-primary rounded-full blur-3xl"></div>
+        </div>
+        
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+            <div class="max-w-4xl mx-auto text-center">
+                <div class="inline-flex items-center space-x-2 bg-emerald-500/20 backdrop-blur-sm px-4 py-2 rounded-full mb-6 border border-emerald-500/30">
+                    <span class="w-2 h-2 bg-emerald-primary rounded-full animate-pulse"></span>
+                    <span class="text-sm font-medium">Most Popular Service • 24/7 Operations</span>
+                </div>
+                
+                <h1 class="text-5xl lg:text-6xl font-bold mb-6" style="letter-spacing: -0.5px;">
+                    24/7 Managed DevOps Operations
+                </h1>
+                
+                <p class="text-xl text-gray-300 mb-8 leading-relaxed">
+                    We operate your infrastructure around the clock. Deployments, incidents, monitoring, optimization—all handled. You focus on product. We guarantee 99.5-99.99% uptime.
+                </p>
+                
+                <div class="flex flex-col sm:flex-row gap-4 justify-center mb-12">
+                    <a href="#pricing" class="inline-flex items-center justify-center px-8 py-4 bg-gradient-to-r from-emerald-primary to-blue-primary text-white font-bold rounded-lg hover:scale-105 transition-transform duration-300 shadow-xl">
+                        View Pricing
+                        <i class="fas fa-arrow-down ml-2"></i>
+                    </a>
+                    <a href="case-studies.html" class="inline-flex items-center justify-center px-8 py-4 bg-white/10 backdrop-blur-sm text-white font-semibold rounded-lg hover:bg-white/20 transition-colors duration-300 border border-white/20">
+                        See Results
+                        <i class="fas fa-chart-line ml-2"></i>
+                    </a>
+                </div>
+                
+                <div class="grid grid-cols-3 gap-8 max-w-2xl mx-auto">
+                    <div>
+                        <div class="text-3xl font-bold mb-2">24/7</div>
+                        <div class="text-sm text-gray-400">On-Call Coverage</div>
+                    </div>
+                    <div>
+                        <div class="text-3xl font-bold mb-2">99.99%</div>
+                        <div class="text-sm text-gray-400">Uptime SLA</div>
+                    </div>
+                    <div>
+                        <div class="text-3xl font-bold mb-2">&lt;5min</div>
+                        <div class="text-sm text-gray-400">P1 Response</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- What's Included -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-navy mb-4">What's Included</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Comprehensive 24/7 infrastructure operations and DevOps management
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-slate-bg rounded-xl p-6 hover:shadow-lg transition-shadow">
+                    <div class="w-12 h-12 bg-blue-100 rounded-lg flex items-center justify-center mb-4">
+                        <i class="fas fa-rocket text-blue-primary text-xl"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-navy mb-2">Deployment Management</h3>
+                    <p class="text-gray-600 text-sm">We handle all production deployments. Blue-green strategies, automated rollbacks, health checks. Zero-downtime releases.</p>
+                </div>
+                
+                <div class="bg-slate-bg rounded-xl p-6 hover:shadow-lg transition-shadow">
+                    <div class="w-12 h-12 bg-red-100 rounded-lg flex items-center justify-center mb-4">
+                        <i class="fas fa-exclamation-triangle text-red-500 text-xl"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-navy mb-2">24/7 Incident Response</h3>
+                    <p class="text-gray-600 text-sm">On-call engineers respond to alerts. P1 incidents: <5 min response. We troubleshoot, fix, and document everything.</p>
+                </div>
+                
+                <div class="bg-slate-bg rounded-xl p-6 hover:shadow-lg transition-shadow">
+                    <div class="w-12 h-12 bg-emerald-100 rounded-lg flex items-center justify-center mb-4">
+                        <i class="fas fa-chart-area text-emerald-primary text-xl"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-navy mb-2">Monitoring & Alerting</h3>
+                    <p class="text-gray-600 text-sm">Prometheus + Grafana dashboards. Custom alerts for your SLOs. PagerDuty integration. We watch your systems 24/7.</p>
+                </div>
+                
+                <div class="bg-slate-bg rounded-xl p-6 hover:shadow-lg transition-shadow">
+                    <div class="w-12 h-12 bg-purple-100 rounded-lg flex items-center justify-center mb-4">
+                        <i class="fas fa-server text-purple-600 text-xl"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-navy mb-2">Infrastructure Management</h3>
+                    <p class="text-gray-600 text-sm">Kubernetes cluster operations, database maintenance, backups, security patches. We keep everything running smoothly.</p>
+                </div>
+                
+                <div class="bg-slate-bg rounded-xl p-6 hover:shadow-lg transition-shadow">
+                    <div class="w-12 h-12 bg-yellow-100 rounded-lg flex items-center justify-center mb-4">
+                        <i class="fas fa-dollar-sign text-yellow-600 text-xl"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-navy mb-2">Cost Optimization</h3>
+                    <p class="text-gray-600 text-sm">Monthly cost reviews. We identify waste, implement rightsizing, reserved instances. Continuous optimization.</p>
+                </div>
+                
+                <div class="bg-slate-bg rounded-xl p-6 hover:shadow-lg transition-shadow">
+                    <div class="w-12 h-12 bg-orange-100 rounded-lg flex items-center justify-center mb-4">
+                        <i class="fas fa-shield-alt text-orange-600 text-xl"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-navy mb-2">Security Management</h3>
+                    <p class="text-gray-600 text-sm">Vulnerability scanning, security patches, compliance support (SOC 2, HIPAA, PCI-DSS). We keep you secure.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Tiers -->
+    <section id="pricing" class="py-20 bg-slate-bg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-navy mb-4">Choose Your Tier</h2>
+                <p class="text-xl text-gray-600">Flexible plans for teams of all sizes</p>
+            </div>
+            
+            <div class="grid lg:grid-cols-3 gap-8 mb-12">
+                <!-- Standard -->
+                <div class="bg-white rounded-2xl p-8 shadow-lg hover:shadow-xl transition-all duration-300">
+                    <div class="text-sm font-semibold text-blue-primary mb-2">STANDARD</div>
+                    <div class="text-4xl font-bold text-navy mb-2">Contact Us<span class="text-lg text-gray-600"></span></div>
+                    <div class="text-sm text-gray-600 mb-6 pb-6 border-b border-gray-200">Small teams (1-15 engineers)</div>
+                    
+                    <ul class="space-y-4 mb-8">
+                        <li class="flex items-start space-x-3">
+                            <i class="fas fa-check text-emerald-primary mt-1"></i>
+                            <span class="text-sm">Business hours support (9 AM-6 PM IST)</span>
+                        </li>
+                        <li class="flex items-start space-x-3">
+                            <i class="fas fa-check text-emerald-primary mt-1"></i>
+                            <span class="text-sm">5 deployments/day maximum</span>
+                        </li>
+                        <li class="flex items-start space-x-3">
+                            <i class="fas fa-check text-emerald-primary mt-1"></i>
+                            <span class="text-sm">Infrastructure monitoring & alerting</span>
+                        </li>
+                        <li class="flex items-start space-x-3">
+                            <i class="fas fa-check text-emerald-primary mt-1"></i>
+                            <span class="text-sm">Monthly optimization reviews</span>
+                        </li>
+                        <li class="flex items-start space-x-3">
+                            <i class="fas fa-check text-emerald-primary mt-1"></i>
+                            <span class="text-sm">P1 incidents: &lt;1 hour response</span>
+                        </li>
+                        <li class="flex items-start space-x-3">
+                            <i class="fas fa-check text-emerald-primary mt-1"></i>
+                            <span class="text-sm font-semibold">99.5% uptime SLA</span>
+                        </li>
+                    </ul>
+                    
+                    <a href="contact.html" class="block w-full text-center px-6 py-3 bg-navy text-white font-semibold rounded-lg hover:bg-navy-light transition-colors">
+                        Get Started
+                    </a>
+                </div>
+                
+                <!-- Premium -->
+                <div class="bg-gradient-to-br from-blue-primary to-emerald-primary text-white rounded-2xl p-8 shadow-2xl transform lg:scale-105 relative">
+                    <div class="absolute top-0 right-0 bg-yellow-400 text-navy text-xs font-bold px-3 py-1 rounded-bl-lg rounded-tr-2xl">
+                        RECOMMENDED
+                    </div>
+                    <div class="text-sm font-semibold mb-2 opacity-90">PREMIUM</div>
+                    <div class="text-4xl font-bold mb-2">Let's Talk<span class="text-lg opacity-90"></span></div>
+                    <div class="text-sm opacity-90 mb-6 pb-6 border-b border-white/20">Medium teams (16-40 engineers)</div>
+                    
+                    <ul class="space-y-4 mb-8">
+                        <li class="flex items-start space-x-3">
+                            <i class="fas fa-check mt-1"></i>
+                            <span class="text-sm">24/7 support & on-call coverage</span>
+                        </li>
+                        <li class="flex items-start space-x-3">
+                            <i class="fas fa-check mt-1"></i>
+                            <span class="text-sm">Unlimited deployments</span>
+                        </li>
+                        <li class="flex items-start space-x-3">
+                            <i class="fas fa-check mt-1"></i>
+                            <span class="text-sm">Advanced monitoring (Prometheus + Grafana)</span>
+                        </li>
+                        <li class="flex items-start space-x-3">
+                            <i class="fas fa-check mt-1"></i>
+                            <span class="text-sm">Weekly optimization & cost reviews</span>
+                        </li>
+                        <li class="flex items-start space-x-3">
+                            <i class="fas fa-check mt-1"></i>
+                            <span class="text-sm">P1 incidents: &lt;15 min response</span>
+                        </li>
+                        <li class="flex items-start space-x-3">
+                            <i class="fas fa-check mt-1"></i>
+                            <span class="text-sm">Security scanning & patch management</span>
+                        </li>
+                        <li class="flex items-start space-x-3">
+                            <i class="fas fa-check mt-1"></i>
+                            <span class="text-sm font-semibold">99.9% uptime SLA</span>
+                        </li>
+                    </ul>
+                    
+                    <a href="contact.html" class="block w-full text-center px-6 py-3 bg-white text-blue-primary font-semibold rounded-lg hover:bg-gray-100 transition-colors">
+                        Get Started
+                    </a>
+                </div>
+                
+                <!-- Enterprise -->
+                <div class="bg-white rounded-2xl p-8 shadow-lg hover:shadow-xl transition-all duration-300">
+                    <div class="text-sm font-semibold text-purple-600 mb-2">ENTERPRISE</div>
+                    <div class="text-4xl font-bold text-navy mb-2">Custom<span class="text-lg text-gray-600"></span></div>
+                    <div class="text-sm text-gray-600 mb-6 pb-6 border-b border-gray-200">Large teams (40+ engineers) • Tailored SLA</div>
+                    
+                    <ul class="space-y-4 mb-8">
+                        <li class="flex items-start space-x-3">
+                            <i class="fas fa-check text-emerald-primary mt-1"></i>
+                            <span class="text-sm">24/7 dedicated on-call engineer</span>
+                        </li>
+                        <li class="flex items-start space-x-3">
+                            <i class="fas fa-check text-emerald-primary mt-1"></i>
+                            <span class="text-sm">Unlimited everything</span>
+                        </li>
+                        <li class="flex items-start space-x-3">
+                            <i class="fas fa-check text-emerald-primary mt-1"></i>
+                            <span class="text-sm">Multi-region failover & DR setup</span>
+                        </li>
+                        <li class="flex items-start space-x-3">
+                            <i class="fas fa-check text-emerald-primary mt-1"></i>
+                            <span class="text-sm">Daily optimization & cost analysis</span>
+                        </li>
+                        <li class="flex items-start space-x-3">
+                            <i class="fas fa-check text-emerald-primary mt-1"></i>
+                            <span class="text-sm">P1 incidents: &lt;5 min response</span>
+                        </li>
+                        <li class="flex items-start space-x-3">
+                            <i class="fas fa-check text-emerald-primary mt-1"></i>
+                            <span class="text-sm">Compliance support (SOC 2, HIPAA, PCI-DSS)</span>
+                        </li>
+                        <li class="flex items-start space-x-3">
+                            <i class="fas fa-check text-emerald-primary mt-1"></i>
+                            <span class="text-sm">Quarterly disaster recovery drills</span>
+                        </li>
+                        <li class="flex items-start space-x-3">
+                            <i class="fas fa-check text-emerald-primary mt-1"></i>
+                            <span class="text-sm font-semibold">99.99% uptime SLA</span>
+                        </li>
+                    </ul>
+                    
+                    <a href="contact.html" class="block w-full text-center px-6 py-3 bg-navy text-white font-semibold rounded-lg hover:bg-navy-light transition-colors">
+                        Get Started
+                    </a>
+                </div>
+            </div>
+            
+            <div class="bg-white rounded-xl p-8 text-center">
+                <p class="text-gray-700 mb-4">
+                    <strong>Not sure which tier?</strong> Start with a <a href="audit.html" class="text-blue-primary hover:underline">free infrastructure audit</a> and we'll recommend the best fit.
+                </p>
+                <p class="text-sm text-gray-500">
+                    All plans include a 30-day money-back guarantee. No long-term contracts required for Standard tier.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Feature Comparison -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-bold text-navy mb-12 text-center">Detailed Feature Comparison</h2>
+            
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm">
+                    <thead>
+                        <tr>
+                            <th class="text-left py-4 px-4">Feature</th>
+                            <th class="text-center py-4 px-4 bg-slate-bg">Standard</th>
+                            <th class="text-center py-4 px-4 bg-blue-50">Premium</th>
+                            <th class="text-center py-4 px-4 bg-slate-bg">Enterprise</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr class="border-t">
+                            <td class="py-3 px-4 font-semibold">Support Hours</td>
+                            <td class="py-3 px-4 text-center bg-slate-bg">Business hours</td>
+                            <td class="py-3 px-4 text-center bg-blue-50">24/7</td>
+                            <td class="py-3 px-4 text-center bg-slate-bg">24/7 + dedicated</td>
+                        </tr>
+                        <tr class="border-t">
+                            <td class="py-3 px-4 font-semibold">Deployments/day</td>
+                            <td class="py-3 px-4 text-center bg-slate-bg">5 max</td>
+                            <td class="py-3 px-4 text-center bg-blue-50">Unlimited</td>
+                            <td class="py-3 px-4 text-center bg-slate-bg">Unlimited</td>
+                        </tr>
+                        <tr class="border-t">
+                            <td class="py-3 px-4 font-semibold">P1 Response Time</td>
+                            <td class="py-3 px-4 text-center bg-slate-bg">&lt;1 hour</td>
+                            <td class="py-3 px-4 text-center bg-blue-50">&lt;15 min</td>
+                            <td class="py-3 px-4 text-center bg-slate-bg">&lt;5 min</td>
+                        </tr>
+                        <tr class="border-t">
+                            <td class="py-3 px-4 font-semibold">Uptime SLA</td>
+                            <td class="py-3 px-4 text-center bg-slate-bg">99.5%</td>
+                            <td class="py-3 px-4 text-center bg-blue-50">99.9%</td>
+                            <td class="py-3 px-4 text-center bg-slate-bg">99.99%</td>
+                        </tr>
+                        <tr class="border-t">
+                            <td class="py-3 px-4 font-semibold">Cost Optimization</td>
+                            <td class="py-3 px-4 text-center bg-slate-bg">Monthly</td>
+                            <td class="py-3 px-4 text-center bg-blue-50">Weekly</td>
+                            <td class="py-3 px-4 text-center bg-slate-bg">Daily</td>
+                        </tr>
+                        <tr class="border-t">
+                            <td class="py-3 px-4 font-semibold">Multi-region Setup</td>
+                            <td class="py-3 px-4 text-center bg-slate-bg"><i class="fas fa-times text-gray-400"></i></td>
+                            <td class="py-3 px-4 text-center bg-blue-50">Add-on</td>
+                            <td class="py-3 px-4 text-center bg-slate-bg"><i class="fas fa-check text-emerald-primary"></i></td>
+                        </tr>
+                        <tr class="border-t">
+                            <td class="py-3 px-4 font-semibold">Compliance Support</td>
+                            <td class="py-3 px-4 text-center bg-slate-bg">Basic</td>
+                            <td class="py-3 px-4 text-center bg-blue-50">Advanced</td>
+                            <td class="py-3 px-4 text-center bg-slate-bg">Full + audit participation</td>
+                        </tr>
+                        <tr class="border-t">
+                            <td class="py-3 px-4 font-semibold">DR Drills</td>
+                            <td class="py-3 px-4 text-center bg-slate-bg"><i class="fas fa-times text-gray-400"></i></td>
+                            <td class="py-3 px-4 text-center bg-blue-50"><i class="fas fa-times text-gray-400"></i></td>
+                            <td class="py-3 px-4 text-center bg-slate-bg">Quarterly</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="py-20 bg-gradient-to-br from-navy via-blue-900 to-navy-light text-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-4xl lg:text-5xl font-bold mb-6">Ready to Get Started?</h2>
+            <p class="text-xl text-gray-300 mb-8">
+                Schedule a consultation to discuss your infrastructure needs and choose the right tier.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="contact.html" class="inline-flex items-center justify-center px-8 py-4 bg-gradient-to-r from-emerald-primary to-blue-primary text-white font-bold rounded-lg hover:scale-105 transition-transform duration-300 shadow-xl">
+                    Schedule Consultation <i class="fas fa-arrow-right ml-2"></i>
+                </a>
+                <a href="audit.html" class="inline-flex items-center justify-center px-8 py-4 bg-white/10 backdrop-blur-sm text-white font-semibold rounded-lg hover:bg-white/20 transition-colors duration-300 border border-white/20">
+                    Get Free Audit <i class="fas fa-search ml-2"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-navy text-gray-300 py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
+                <div>
+                    <div class="flex items-center space-x-2 mb-6">
+                        <div class="w-10 h-10 bg-gradient-to-br from-blue-primary to-emerald-primary rounded-lg flex items-center justify-center">
+                            <i class="fas fa-cube text-white text-xl"></i>
+                        </div>
+                        <span class="text-2xl font-bold text-white">InfraEdge</span>
+                    </div>
+                    <p class="text-sm mb-6">Infrastructure engineering for startups scaling from Seed to Series B.</p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors"><i class="fab fa-linkedin text-xl"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors"><i class="fab fa-github text-xl"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors"><i class="fab fa-twitter text-xl"></i></a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h3 class="text-white font-semibold mb-4">Services</h3>
+                    <ul class="space-y-3 text-sm">
+                        <li><a href="audit.html" class="hover:text-white transition-colors">Infrastructure Audit</a></li>
+                        <li><a href="services.html#devops-setup" class="hover:text-white transition-colors">DevOps Setup</a></li>
+                        <li><a href="managed-devops.html" class="hover:text-white transition-colors">Managed DevOps</a></li>
+                        <li><a href="services.html#devsecops" class="hover:text-white transition-colors">DevSecOps</a></li>
+                        <li><a href="services.html#cost-optimization" class="hover:text-white transition-colors">Cloud Cost Optimization</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="text-white font-semibold mb-4">Company</h3>
+                    <ul class="space-y-3 text-sm">
+                        <li><a href="about.html" class="hover:text-white transition-colors">About</a></li>
+                        <li><a href="case-studies.html" class="hover:text-white transition-colors">Case Studies</a></li>
+                        <li><a href="contact.html" class="hover:text-white transition-colors">Contact</a></li>
+                        <li><a href="faq.html" class="hover:text-white transition-colors">FAQ</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="text-white font-semibold mb-4">Legal & Contact</h3>
+                    <ul class="space-y-3 text-sm">
+                        <li><a href="#" class="hover:text-white transition-colors">Privacy Policy</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Terms of Service</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Security Policy</a></li>
+                        <li class="pt-2"><a href="mailto:support@infraedge.io" class="text-blue-primary hover:text-emerald-primary transition-colors">support@infraedge.io</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-700 pt-8 text-sm text-center text-gray-400">
+                <p>&copy; 2026 InfraEdge. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

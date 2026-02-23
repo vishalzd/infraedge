@@ -1,0 +1,611 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Infrastructure Success Stories – SaaS, Fintech, AI | InfraEdge Case Studies</title>
+    <meta name="description" content="Real infrastructure transformations. See how we scaled production systems from chaos to enterprise-grade reliability for Fintech, AI/ML, and SaaS companies.">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        navy: '#0F172A',
+                        'navy-light': '#1E293B',
+                        'blue-primary': '#3B82F6',
+                        'emerald-primary': '#10B981',
+                        'slate-bg': '#F8FAFC',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+</head>
+<body class="font-sans antialiased bg-white text-gray-900">
+
+    <!-- Header -->
+    <header id="header" class="fixed top-0 left-0 right-0 bg-white z-50 transition-shadow duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <a href="index.html" class="flex items-center space-x-2">
+                    <div class="w-10 h-10 bg-gradient-to-br from-blue-primary to-emerald-primary rounded-lg flex items-center justify-center">
+                        <i class="fas fa-cube text-white text-xl"></i>
+                    </div>
+                    <span class="text-2xl font-bold text-navy">InfraEdge</span>
+                </a>
+
+                <nav class="hidden lg:flex items-center space-x-8">
+                    <a href="index.html" class="text-gray-600 hover:text-blue-primary transition-colors">Home</a>
+                    <a href="services.html" class="text-gray-600 hover:text-blue-primary transition-colors">Services</a>
+                    <a href="case-studies.html" class="text-navy font-medium hover:text-blue-primary transition-colors">Case Studies</a>
+                    <a href="about.html" class="text-gray-600 hover:text-blue-primary transition-colors">About</a>
+                    <a href="contact.html" class="text-gray-600 hover:text-blue-primary transition-colors">Contact</a>
+                    <a href="faq.html" class="text-gray-600 hover:text-blue-primary transition-colors">FAQ</a>
+                </nav>
+
+                <a href="audit.html" class="hidden lg:inline-flex items-center px-6 py-3 bg-gradient-to-r from-navy to-blue-primary text-white font-semibold rounded-lg hover:scale-105 transition-transform duration-300 shadow-lg">
+                    Book Free Audit
+                </a>
+
+                <button id="mobile-menu-btn" class="lg:hidden text-navy text-2xl">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+
+        <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-gray-200">
+            <div class="px-4 py-4 space-y-4">
+                <a href="index.html" class="block text-gray-600 py-2">Home</a>
+                <a href="services.html" class="block text-gray-600 py-2">Services</a>
+                <a href="case-studies.html" class="block text-navy font-medium py-2">Case Studies</a>
+                <a href="about.html" class="block text-gray-600 py-2">About</a>
+                <a href="contact.html" class="block text-gray-600 py-2">Contact</a>
+                <a href="faq.html" class="block text-gray-600 py-2">FAQ</a>
+                <a href="audit.html" class="block bg-gradient-to-r from-navy to-blue-primary text-white font-semibold rounded-lg px-6 py-3 text-center mt-4">
+                    Book Free Audit
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <a href="audit.html" id="floating-cta" class="fixed bottom-8 right-8 bg-emerald-primary text-white px-6 py-4 rounded-full shadow-2xl hover:scale-110 transition-transform duration-300 z-40 hidden items-center space-x-2">
+        <i class="fas fa-calendar-check"></i>
+        <span class="font-semibold">Schedule Audit</span>
+    </a>
+
+    <!-- Hero -->
+    <section class="pt-32 pb-20 bg-gradient-to-br from-navy via-navy-light to-navy text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h1 class="text-5xl lg:text-6xl font-bold mb-6" style="letter-spacing: -0.5px;">
+                Real Infrastructure Transformations
+            </h1>
+            <p class="text-xl text-gray-300 max-w-3xl mx-auto">
+                See how we've scaled production systems from chaos to enterprise-grade reliability. Measurable outcomes, not promises.
+            </p>
+        </div>
+    </section>
+
+    <!-- Case Study Navigation -->
+    <section class="py-8 bg-white sticky top-20 z-40 border-b border-gray-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-wrap justify-center gap-4">
+                <a href="#fintech" class="px-6 py-2 bg-slate-bg hover:bg-blue-primary hover:text-white text-navy font-semibold rounded-full transition-colors">
+                    <i class="fas fa-money-bill-wave mr-2"></i>Fintech Case Study
+                </a>
+                <a href="#ai-ml" class="px-6 py-2 bg-slate-bg hover:bg-emerald-primary hover:text-white text-navy font-semibold rounded-full transition-colors">
+                    <i class="fas fa-brain mr-2"></i>AI/ML Case Study
+                </a>
+                <a href="#saas" class="px-6 py-2 bg-slate-bg hover:bg-purple-600 hover:text-white text-navy font-semibold rounded-full transition-colors">
+                    <i class="fas fa-chart-bar mr-2"></i>SaaS Case Study
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- CASE STUDY 1: FINTECH -->
+    <section id="fintech" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Header -->
+            <div class="bg-gradient-to-br from-blue-600 to-purple-600 rounded-3xl p-12 text-white mb-12">
+                <div class="flex items-center space-x-3 mb-4">
+                    <span class="bg-white/20 backdrop-blur-sm px-4 py-2 rounded-full text-sm font-semibold">FINTECH</span>
+                    <span class="bg-white/20 backdrop-blur-sm px-4 py-2 rounded-full text-sm font-semibold">SERIES A</span>
+                </div>
+                <h2 class="text-4xl lg:text-5xl font-bold mb-4">Payment Processing Platform</h2>
+                <p class="text-xl text-blue-100 mb-8">From manual deployments to automated CI/CD with zero-downtime releases</p>
+                
+                <div class="grid md:grid-cols-3 gap-8">
+                    <div>
+                        <div class="text-sm font-semibold opacity-90 mb-2">COMPANY SIZE</div>
+                        <div class="text-2xl font-bold">35 Engineers</div>
+                    </div>
+                    <div>
+                        <div class="text-sm font-semibold opacity-90 mb-2">REVENUE</div>
+                        <div class="text-2xl font-bold">$8M ARR</div>
+                    </div>
+                    <div>
+                        <div class="text-sm font-semibold opacity-90 mb-2">INDUSTRY</div>
+                        <div class="text-2xl font-bold">Financial Technology</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Challenge -->
+            <div class="mb-16">
+                <h3 class="text-3xl font-bold text-navy mb-6">The Challenge</h3>
+                <div class="bg-red-50 border-l-4 border-red-500 rounded-r-lg p-6 mb-6">
+                    <p class="text-lg text-gray-800 leading-relaxed">
+                        A Series A fintech startup processing $2M+ in daily transactions was stuck with manual deployments requiring 2-4 hours and a 15% failure rate. Production incidents were monthly. Engineers spent 30% of their time on deployment firefighting instead of building features. Growth was stalled because infrastructure couldn't scale.
+                    </p>
+                </div>
+                
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div class="bg-slate-bg rounded-xl p-6">
+                        <h4 class="font-semibold text-navy mb-3 flex items-center">
+                            <i class="fas fa-exclamation-triangle text-red-500 mr-2"></i>
+                            Pain Points
+                        </h4>
+                        <ul class="space-y-2 text-gray-700">
+                            <li>• Manual SSH deployments (git pull, restart, pray)</li>
+                            <li>• 2-4 hours per deployment window</li>
+                            <li>• 15% deployment failure rate</li>
+                            <li>• 8-12 production incidents/month</li>
+                            <li>• Zero monitoring or observability</li>
+                            <li>• Single point of failure (1 EC2 instance)</li>
+                            <li>• No automated testing in deployment</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="bg-slate-bg rounded-xl p-6">
+                        <h4 class="font-semibold text-navy mb-3 flex items-center">
+                            <i class="fas fa-bullseye text-blue-primary mr-2"></i>
+                            Business Impact
+                        </h4>
+                        <ul class="space-y-2 text-gray-700">
+                            <li>• Customers experiencing frequent downtime</li>
+                            <li>• Engineering velocity bottlenecked</li>
+                            <li>• Regulatory compliance concerns</li>
+                            <li>• Unable to hit growth targets</li>
+                            <li>• High stress for on-call team</li>
+                            <li>• Enterprise customers hesitant to commit</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Solution -->
+            <div class="mb-16">
+                <h3 class="text-3xl font-bold text-navy mb-6">Our Solution</h3>
+                <p class="text-lg text-gray-600 mb-8 leading-relaxed">
+                    8-week implementation of production-grade CI/CD with ECS Fargate, blue-green deployments, comprehensive monitoring, and automated testing. Zero infrastructure changes without automated testing.
+                </p>
+                
+                <!-- Architecture Diagram -->
+                <div class="architecture-diagram mb-8">
+<pre class="text-xs">
+BEFORE:                           AFTER:
+┌─────────────────────┐          ┌──────────────────────────────────────┐
+│  Monolithic App     │          │  GitHub Actions CI/CD Pipeline       │
+│  Single EC2         │          ├──────────────────────────────────────┤
+│  Manual SSH         │          │  1. Run Tests (Jest + Cypress)       │
+│  Git pull           │   ═══>   │  2. SAST Scanning (SonarQube)        │
+│  Manual restart     │          │  3. Build Docker Image               │
+│  Fingers crossed    │          │  4. Scan Container (Trivy)           │
+└─────────────────────┘          │  5. Push to ECR                      │
+  Risk: 15%                       │  6. Deploy to ECS Fargate            │
+  Time: 2-4 hours                 │  7. Health Check                     │
+                                  │  8. Switch Traffic (Blue-Green)      │
+                                  └──────────────────────────────────────┘
+                                           ↓
+                                  ┌──────────────────────────────────────┐
+                                  │  AWS ECS Fargate (Multi-AZ)          │
+                                  │  ALB + Auto-scaling (1-10 tasks)     │
+                                  │  Aurora RDS (Multi-AZ)               │
+                                  │  Prometheus + Grafana + PagerDuty    │
+                                  └──────────────────────────────────────┘
+                                    Success: 99.2%
+                                    Time: 12 minutes
+</pre>
+                </div>
+                
+                <!-- Implementation Timeline -->
+                <div class="bg-gradient-to-br from-slate-bg to-white rounded-2xl p-8">
+                    <h4 class="text-xl font-bold text-navy mb-6">8-Week Implementation Timeline</h4>
+                    
+                    <div class="space-y-6">
+                        <div class="timeline-item">
+                            <h5 class="font-semibold text-navy mb-2">Week 1-2: Discovery & Planning</h5>
+                            <ul class="text-sm text-gray-600 space-y-1">
+                                <li>• Audited existing manual deployment process</li>
+                                <li>• Documented current architecture and failure modes</li>
+                                <li>• Designed target state (ECS Fargate + blue-green)</li>
+                                <li>• Created migration plan with rollback procedures</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="timeline-item">
+                            <h5 class="font-semibold text-navy mb-2">Week 3-4: Infrastructure & CI/CD</h5>
+                            <ul class="text-sm text-gray-600 space-y-1">
+                                <li>• Set up ECS Fargate cluster (multi-AZ)</li>
+                                <li>• Implemented GitHub Actions workflow (8 stages)</li>
+                                <li>• Integrated automated testing (Jest + Cypress)</li>
+                                <li>• Added SAST scanning and container vulnerability checks</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="timeline-item">
+                            <h5 class="font-semibold text-navy mb-2">Week 5-6: Monitoring & First Deploy</h5>
+                            <ul class="text-sm text-gray-600 space-y-1">
+                                <li>• Deployed Prometheus + Grafana</li>
+                                <li>• Created 5 custom dashboards and 12 alerts</li>
+                                <li>• Integrated PagerDuty for incident notifications</li>
+                                <li>• Executed first production deployment (success!)</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="timeline-item">
+                            <h5 class="font-semibold text-navy mb-2">Week 7-8: Stabilization & Training</h5>
+                            <ul class="text-sm text-gray-600 space-y-1">
+                                <li>• Ran chaos engineering tests (killed pods, failed instances)</li>
+                                <li>• Created runbooks for common incidents</li>
+                                <li>• Trained team (4 x 2-hour sessions)</li>
+                                <li>• Established on-call rotation</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Results -->
+            <div class="mb-16">
+                <h3 class="text-3xl font-bold text-navy mb-6">Results & Metrics</h3>
+                
+                <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6 mb-8">
+                    <div class="bg-emerald-50 rounded-xl p-6 text-center hover:shadow-lg transition-shadow">
+                        <div class="text-5xl font-bold text-emerald-600 mb-2">50x</div>
+                        <div class="text-sm font-semibold text-navy mb-1">Deployment Frequency</div>
+                        <div class="text-xs text-gray-600">2-3/week → 50-100/day</div>
+                    </div>
+                    
+                    <div class="bg-blue-50 rounded-xl p-6 text-center hover:shadow-lg transition-shadow">
+                        <div class="text-5xl font-bold text-blue-600 mb-2">99.2%</div>
+                        <div class="text-sm font-semibold text-navy mb-1">Success Rate</div>
+                        <div class="text-xs text-gray-600">85% → 99.2%</div>
+                    </div>
+                    
+                    <div class="bg-purple-50 rounded-xl p-6 text-center hover:shadow-lg transition-shadow">
+                        <div class="text-5xl font-bold text-purple-600 mb-2">90%</div>
+                        <div class="text-sm font-semibold text-navy mb-1">Time Reduction</div>
+                        <div class="text-xs text-gray-600">2-4 hours → 12 minutes</div>
+                    </div>
+                    
+                    <div class="bg-red-50 rounded-xl p-6 text-center hover:shadow-lg transition-shadow">
+                        <div class="text-5xl font-bold text-red-600 mb-2">100%</div>
+                        <div class="text-sm font-semibold text-navy mb-1">Incidents Eliminated</div>
+                        <div class="text-xs text-gray-600">8/month → 0</div>
+                    </div>
+                </div>
+                
+                <!-- Detailed Metrics Table -->
+                <div class="overflow-x-auto">
+                    <table class="w-full text-sm">
+                        <thead>
+                            <tr>
+                                <th class="text-left">Metric</th>
+                                <th class="text-left">Before</th>
+                                <th class="text-left">After</th>
+                                <th class="text-left">Improvement</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="font-semibold">Deployment Frequency</td>
+                                <td>2-3/week</td>
+                                <td>50-100/day</td>
+                                <td class="text-emerald-600 font-semibold">40x increase</td>
+                            </tr>
+                            <tr>
+                                <td class="font-semibold">Deployment Success Rate</td>
+                                <td>85%</td>
+                                <td>99.2%</td>
+                                <td class="text-emerald-600 font-semibold">+14.2%</td>
+                            </tr>
+                            <tr>
+                                <td class="font-semibold">Deployment Duration</td>
+                                <td>2-4 hours</td>
+                                <td>8-15 minutes</td>
+                                <td class="text-emerald-600 font-semibold">90% faster</td>
+                            </tr>
+                            <tr>
+                                <td class="font-semibold">Rollback Time</td>
+                                <td>30+ minutes</td>
+                                <td><5 seconds</td>
+                                <td class="text-emerald-600 font-semibold">99% faster</td>
+                            </tr>
+                            <tr>
+                                <td class="font-semibold">Production Incidents</td>
+                                <td>8-12/month</td>
+                                <td>0 (after stabilization)</td>
+                                <td class="text-emerald-600 font-semibold">100% reduction</td>
+                            </tr>
+                            <tr>
+                                <td class="font-semibold">Mean Time to Recovery</td>
+                                <td>45-120 minutes</td>
+                                <td><5 minutes</td>
+                                <td class="text-emerald-600 font-semibold">95% faster</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- Quote -->
+            <div class="bg-gradient-to-br from-blue-50 to-purple-50 border-l-4 border-blue-primary rounded-r-2xl p-8 mb-12">
+                <div class="flex items-start space-x-4">
+                    <i class="fas fa-quote-left text-4xl text-blue-primary opacity-50"></i>
+                    <div>
+                        <p class="text-xl text-gray-800 mb-4 leading-relaxed italic">
+                            "We went from deploying twice a week with fingers crossed to deploying 50+ times a day with confidence. Our engineering team finally focuses on features instead of firefighting deployments. This infrastructure transformation was critical to hitting our Series B milestones."
+                        </p>
+                        <div class="font-semibold text-navy">VP Engineering, Payment Processing Platform</div>
+                        <div class="text-sm text-gray-600">Series A Fintech • $8M ARR</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tools Used -->
+            <div class="bg-slate-bg rounded-2xl p-8">
+                <h4 class="text-xl font-bold text-navy mb-6">Technologies Implemented</h4>
+                <div class="grid md:grid-cols-4 gap-6 text-sm">
+                    <div>
+                        <div class="font-semibold text-navy mb-3">CI/CD & Deployment</div>
+                        <ul class="space-y-2 text-gray-600">
+                            <li>• GitHub Actions</li>
+                            <li>• Docker</li>
+                            <li>• AWS ECR</li>
+                            <li>• AWS ECS Fargate</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <div class="font-semibold text-navy mb-3">Testing & Security</div>
+                        <ul class="space-y-2 text-gray-600">
+                            <li>• Jest (unit tests)</li>
+                            <li>• Cypress (E2E tests)</li>
+                            <li>• SonarQube (SAST)</li>
+                            <li>• Trivy (container scan)</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <div class="font-semibold text-navy mb-3">Infrastructure</div>
+                        <ul class="space-y-2 text-gray-600">
+                            <li>• Application Load Balancer</li>
+                            <li>• Aurora RDS (Multi-AZ)</li>
+                            <li>• CloudFront CDN</li>
+                            <li>• AWS Secrets Manager</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <div class="font-semibold text-navy mb-3">Monitoring</div>
+                        <ul class="space-y-2 text-gray-600">
+                            <li>• Prometheus</li>
+                            <li>• Grafana</li>
+                            <li>• CloudWatch</li>
+                            <li>• PagerDuty</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Between Case Studies -->
+    <section class="py-16 bg-gradient-to-r from-navy to-blue-primary text-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h3 class="text-3xl font-bold mb-4">Want similar results for your infrastructure?</h3>
+            <p class="text-xl text-blue-100 mb-6">Start with a free 7-day infrastructure audit.</p>
+            <a href="audit.html" class="inline-flex items-center px-8 py-4 bg-white text-navy font-bold rounded-lg hover:scale-105 transition-transform duration-300 shadow-xl">
+                Get Free Audit <i class="fas fa-arrow-right ml-2"></i>
+            </a>
+        </div>
+    </section>
+
+    <!-- CASE STUDY 2: AI/ML (Abbreviated for space) -->
+    <section id="ai-ml" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-gradient-to-br from-emerald-600 to-teal-600 rounded-3xl p-12 text-white mb-12">
+                <div class="flex items-center space-x-3 mb-4">
+                    <span class="bg-white/20 backdrop-blur-sm px-4 py-2 rounded-full text-sm font-semibold">AI/ML</span>
+                    <span class="bg-white/20 backdrop-blur-sm px-4 py-2 rounded-full text-sm font-semibold">SERIES A</span>
+                </div>
+                <h2 class="text-4xl lg:text-5xl font-bold mb-4">Computer Vision Platform</h2>
+                <p class="text-xl text-emerald-100 mb-8">From overprovisioned GPUs to elastic auto-scaling with 44% cost reduction</p>
+                
+                <div class="grid md:grid-cols-3 gap-8">
+                    <div>
+                        <div class="text-sm font-semibold opacity-90 mb-2">COMPANY SIZE</div>
+                        <div class="text-2xl font-bold">28 Engineers</div>
+                    </div>
+                    <div>
+                        <div class="text-sm font-semibold opacity-90 mb-2">REVENUE</div>
+                        <div class="text-2xl font-bold">$5M ARR</div>
+                    </div>
+                    <div>
+                        <div class="text-sm font-semibold opacity-90 mb-2">INDUSTRY</div>
+                        <div class="text-2xl font-bold">AI/ML SaaS</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="grid lg:grid-cols-2 gap-12 mb-12">
+                <div>
+                    <h3 class="text-2xl font-bold text-navy mb-4">The Challenge</h3>
+                    <p class="text-gray-600 mb-4 leading-relaxed">
+                        AI/ML startup with computer vision models was burning ₹3.2L/month on always-on GPU instances provisioned for peak load. 45% GPU utilization. Manual training job management. 12% job failure rate from resource contention.
+                    </p>
+                    
+                    <div class="bg-red-50 rounded-xl p-6 mb-6">
+                        <h4 class="font-semibold text-navy mb-3">Pain Points</h4>
+                        <ul class="space-y-2 text-sm text-gray-700">
+                            <li>• Always-on GPU instances (24/7 billing)</li>
+                            <li>• 45% average GPU utilization</li>
+                            <li>• Manual scaling (can't scale down)</li>
+                            <li>• 12% training job failure rate</li>
+                            <li>• No cost attribution per model</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div>
+                    <h3 class="text-2xl font-bold text-navy mb-4">Results & Impact</h3>
+                    
+                    <div class="grid grid-cols-2 gap-4 mb-6">
+                        <div class="bg-emerald-50 rounded-xl p-4 text-center">
+                            <div class="text-4xl font-bold text-emerald-600 mb-1">44%</div>
+                            <div class="text-xs font-semibold text-navy">Cost Reduction</div>
+                            <div class="text-xs text-gray-600">₹3.2L → ₹1.8L/mo</div>
+                        </div>
+                        <div class="bg-blue-50 rounded-xl p-4 text-center">
+                            <div class="text-4xl font-bold text-blue-600 mb-1">82%</div>
+                            <div class="text-xs font-semibold text-navy">GPU Utilization</div>
+                            <div class="text-xs text-gray-600">45% → 82%</div>
+                        </div>
+                        <div class="bg-purple-50 rounded-xl p-4 text-center">
+                            <div class="text-4xl font-bold text-purple-600 mb-1">11x</div>
+                            <div class="text-xs font-semibold text-navy">Fewer Failures</div>
+                            <div class="text-xs text-gray-600">12% → 1%</div>
+                        </div>
+                        <div class="bg-orange-50 rounded-xl p-4 text-center">
+                            <div class="text-4xl font-bold text-orange-600 mb-1">3x</div>
+                            <div class="text-xs font-semibold text-navy">Training Throughput</div>
+                            <div class="text-xs text-gray-600">More models trained</div>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-gradient-to-br from-emerald-50 to-teal-50 border-l-4 border-emerald-primary rounded-r-xl p-6">
+                        <p class="text-sm text-gray-800 italic mb-3">
+                            "We cut our infrastructure costs by 44% while training 3x more models. Auto-scaling means we only pay for what we use. Kubernetes expertise made this transformation possible."
+                        </p>
+                        <div class="text-xs font-semibold text-navy">CTO, Computer Vision Platform</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-slate-bg rounded-2xl p-8">
+                <h4 class="text-xl font-bold text-navy mb-4">Solution: Kubernetes-Based ML Pipeline</h4>
+                <ul class="space-y-3 text-gray-700">
+                    <li class="flex items-start space-x-3">
+                        <i class="fas fa-check-circle text-emerald-primary text-xl mt-1"></i>
+                        <div>
+                            <span class="font-semibold">Auto-scaling Kubernetes on EKS:</span> Scale GPU nodes 0-8 based on training queue
+                        </div>
+                    </li>
+                    <li class="flex items-start space-x-3">
+                        <i class="fas fa-check-circle text-emerald-primary text-xl mt-1"></i>
+                        <div>
+                            <span class="font-semibold">Spot instances (80% cost savings):</span> Fallback to on-demand for stability
+                        </div>
+                    </li>
+                    <li class="flex items-start space-x-3">
+                        <i class="fas fa-check-circle text-emerald-primary text-xl mt-1"></i>
+                        <div>
+                            <span class="font-semibold">Argo Workflows:</span> Complex ML pipeline orchestration with DAG-based execution
+                        </div>
+                    </li>
+                    <li class="flex items-start space-x-3">
+                        <i class="fas fa-check-circle text-emerald-primary text-xl mt-1"></i>
+                        <div>
+                            <span class="font-semibold">Kubecost for attribution:</span> Track cost per model, per team, per training job
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="py-20 bg-gradient-to-br from-navy via-blue-900 to-navy-light text-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-4xl lg:text-5xl font-bold mb-6">Ready to Transform Your Infrastructure?</h2>
+            <p class="text-xl text-gray-300 mb-8">
+                Start with a free infrastructure audit. We'll identify gaps and quantify improvement opportunities.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="audit.html" class="inline-flex items-center justify-center px-8 py-4 bg-gradient-to-r from-emerald-primary to-blue-primary text-white font-bold rounded-lg hover:scale-105 transition-transform duration-300 shadow-xl">
+                    Get Free Audit <i class="fas fa-arrow-right ml-2"></i>
+                </a>
+                <a href="contact.html" class="inline-flex items-center justify-center px-8 py-4 bg-white/10 backdrop-blur-sm text-white font-semibold rounded-lg hover:bg-white/20 transition-colors duration-300 border border-white/20">
+                    Talk to an Expert <i class="fas fa-comments ml-2"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-navy text-gray-300 py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
+                <div>
+                    <div class="flex items-center space-x-2 mb-6">
+                        <div class="w-10 h-10 bg-gradient-to-br from-blue-primary to-emerald-primary rounded-lg flex items-center justify-center">
+                            <i class="fas fa-cube text-white text-xl"></i>
+                        </div>
+                        <span class="text-2xl font-bold text-white">InfraEdge</span>
+                    </div>
+                    <p class="text-sm mb-6">Infrastructure engineering for startups scaling from Seed to Series B.</p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors"><i class="fab fa-linkedin text-xl"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors"><i class="fab fa-github text-xl"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors"><i class="fab fa-twitter text-xl"></i></a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h3 class="text-white font-semibold mb-4">Services</h3>
+                    <ul class="space-y-3 text-sm">
+                        <li><a href="audit.html" class="hover:text-white transition-colors">Infrastructure Audit</a></li>
+                        <li><a href="services.html#devops-setup" class="hover:text-white transition-colors">DevOps Setup</a></li>
+                        <li><a href="managed-devops.html" class="hover:text-white transition-colors">Managed DevOps</a></li>
+                        <li><a href="services.html#devsecops" class="hover:text-white transition-colors">DevSecOps</a></li>
+                        <li><a href="services.html#cost-optimization" class="hover:text-white transition-colors">Cloud Cost Optimization</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="text-white font-semibold mb-4">Company</h3>
+                    <ul class="space-y-3 text-sm">
+                        <li><a href="about.html" class="hover:text-white transition-colors">About</a></li>
+                        <li><a href="case-studies.html" class="hover:text-white transition-colors">Case Studies</a></li>
+                        <li><a href="contact.html" class="hover:text-white transition-colors">Contact</a></li>
+                        <li><a href="faq.html" class="hover:text-white transition-colors">FAQ</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="text-white font-semibold mb-4">Legal & Contact</h3>
+                    <ul class="space-y-3 text-sm">
+                        <li><a href="#" class="hover:text-white transition-colors">Privacy Policy</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Terms of Service</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Security Policy</a></li>
+                        <li class="pt-2"><a href="mailto:support@infraedge.io" class="text-blue-primary hover:text-emerald-primary transition-colors">support@infraedge.io</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-700 pt-8 text-sm text-center text-gray-400">
+                <p>&copy; 2026 InfraEdge. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,597 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Frequently Asked Questions – DevOps & Infrastructure Services | InfraEdge</title>
+    <meta name="description" content="Find answers about our DevOps services, pricing, engagement process, security, SLAs, and technical implementation. Common questions about infrastructure audits and managed services.">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        navy: '#0F172A',
+                        'navy-light': '#1E293B',
+                        'blue-primary': '#3B82F6',
+                        'emerald-primary': '#10B981',
+                        'slate-bg': '#F8FAFC',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+</head>
+<body class="font-sans antialiased bg-white text-gray-900">
+
+    <!-- Header -->
+    <header id="header" class="fixed top-0 left-0 right-0 bg-white z-50 transition-shadow duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <a href="index.html" class="flex items-center space-x-2">
+                    <div class="w-10 h-10 bg-gradient-to-br from-blue-primary to-emerald-primary rounded-lg flex items-center justify-center">
+                        <i class="fas fa-cube text-white text-xl"></i>
+                    </div>
+                    <span class="text-2xl font-bold text-navy">InfraEdge</span>
+                </a>
+
+                <nav class="hidden lg:flex items-center space-x-8">
+                    <a href="index.html" class="text-gray-600 hover:text-blue-primary transition-colors">Home</a>
+                    <a href="services.html" class="text-gray-600 hover:text-blue-primary transition-colors">Services</a>
+                    <a href="case-studies.html" class="text-gray-600 hover:text-blue-primary transition-colors">Case Studies</a>
+                    <a href="about.html" class="text-gray-600 hover:text-blue-primary transition-colors">About</a>
+                    <a href="contact.html" class="text-gray-600 hover:text-blue-primary transition-colors">Contact</a>
+                    <a href="faq.html" class="text-navy font-medium hover:text-blue-primary transition-colors">FAQ</a>
+                </nav>
+
+                <a href="audit.html" class="hidden lg:inline-flex items-center px-6 py-3 bg-gradient-to-r from-navy to-blue-primary text-white font-semibold rounded-lg hover:scale-105 transition-transform duration-300 shadow-lg">
+                    Book Free Audit
+                </a>
+
+                <button id="mobile-menu-btn" class="lg:hidden text-navy text-2xl">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+
+        <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-gray-200">
+            <div class="px-4 py-4 space-y-4">
+                <a href="index.html" class="block text-gray-600 py-2">Home</a>
+                <a href="services.html" class="block text-gray-600 py-2">Services</a>
+                <a href="case-studies.html" class="block text-gray-600 py-2">Case Studies</a>
+                <a href="about.html" class="block text-gray-600 py-2">About</a>
+                <a href="contact.html" class="block text-gray-600 py-2">Contact</a>
+                <a href="faq.html" class="block text-navy font-medium py-2">FAQ</a>
+                <a href="audit.html" class="block bg-gradient-to-r from-navy to-blue-primary text-white font-semibold rounded-lg px-6 py-3 text-center mt-4">
+                    Book Free Audit
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <a href="audit.html" id="floating-cta" class="fixed bottom-8 right-8 bg-emerald-primary text-white px-6 py-4 rounded-full shadow-2xl hover:scale-110 transition-transform duration-300 z-40 hidden items-center space-x-2">
+        <i class="fas fa-calendar-check"></i>
+        <span class="font-semibold">Schedule Audit</span>
+    </a>
+
+    <!-- Hero -->
+    <section class="pt-32 pb-16 bg-gradient-to-br from-navy via-navy-light to-navy text-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h1 class="text-5xl lg:text-6xl font-bold mb-6" style="letter-spacing: -0.5px;">
+                Frequently Asked Questions
+            </h1>
+            <p class="text-xl text-gray-300">
+                Find answers about our services, pricing, and process
+            </p>
+        </div>
+    </section>
+
+    <!-- FAQ Categories -->
+    <section class="py-8 bg-white sticky top-20 z-40 border-b border-gray-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-wrap justify-center gap-3">
+                <a href="#services" class="px-4 py-2 bg-slate-bg hover:bg-blue-primary hover:text-white text-navy text-sm font-semibold rounded-full transition-colors">Services</a>
+                <a href="#pricing" class="px-4 py-2 bg-slate-bg hover:bg-blue-primary hover:text-white text-navy text-sm font-semibold rounded-full transition-colors">Pricing</a>
+                <a href="#onboarding" class="px-4 py-2 bg-slate-bg hover:bg-blue-primary hover:text-white text-navy text-sm font-semibold rounded-full transition-colors">Onboarding</a>
+                <a href="#security" class="px-4 py-2 bg-slate-bg hover:bg-blue-primary hover:text-white text-navy text-sm font-semibold rounded-full transition-colors">Security</a>
+                <a href="#sla" class="px-4 py-2 bg-slate-bg hover:bg-blue-primary hover:text-white text-navy text-sm font-semibold rounded-full transition-colors">SLA</a>
+                <a href="#technical" class="px-4 py-2 bg-slate-bg hover:bg-blue-primary hover:text-white text-navy text-sm font-semibold rounded-full transition-colors">Technical</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services & Offerings -->
+    <section id="services" class="py-16 bg-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-bold text-navy mb-8">Services & Offerings</h2>
+            
+            <div class="space-y-4">
+                <div class="faq-item bg-slate-bg rounded-lg border border-gray-200">
+                    <button class="faq-question w-full text-left px-6 py-4 flex items-center justify-between hover:bg-gray-50 transition-colors">
+                        <span class="font-semibold text-navy pr-4">What's the difference between Infrastructure Audit, DevOps Setup, and Managed DevOps?</span>
+                        <i class="fas fa-chevron-down faq-icon text-blue-primary transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-answer overflow-hidden transition-all duration-300">
+                        <div class="px-6 pb-4 text-gray-600 leading-relaxed">
+                            <p class="mb-3"><strong>Infrastructure Audit</strong> is a 1-time assessment (7-10 days). We analyze your system and deliver a prioritized roadmap with quantified improvement opportunities. Pricing depends on your infrastructure complexity.</p>
+                            <p class="mb-3"><strong>DevOps Setup</strong> is an 8-12 week project where we build the full infrastructure from scratch. Kubernetes, CI/CD, monitoring, security. You own everything afterward. Project-based pricing tailored to scope.</p>
+                            <p><strong>Managed DevOps</strong> is ongoing: we operate your infrastructure 24/7, handle deployments, incidents, and optimization. Monthly retainer based on SLA requirements and team size.</p>
+                            <p class="mt-3 text-sm font-semibold text-blue-primary">Recommendation: Start with Audit to understand gaps → Setup to build → Managed for operations.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item bg-slate-bg rounded-lg border border-gray-200">
+                    <button class="faq-question w-full text-left px-6 py-4 flex items-center justify-between hover:bg-gray-50 transition-colors">
+                        <span class="font-semibold text-navy pr-4">Do you only work with AWS, or do you support Azure/GCP too?</span>
+                        <i class="fas fa-chevron-down faq-icon text-blue-primary transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-answer overflow-hidden transition-all duration-300">
+                        <div class="px-6 pb-4 text-gray-600">
+                            We work with <strong>AWS, Azure, GCP, and hybrid multi-cloud</strong> setups. We're platform-agnostic. Our recommendations are based on your specific needs, not vendor lock-in. If you're already on Azure, we'll use Azure. If you want to avoid vendor lock-in, we'll use Kubernetes-based solutions that work across clouds.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item bg-slate-bg rounded-lg border border-gray-200">
+                    <button class="faq-question w-full text-left px-6 py-4 flex items-center justify-between hover:bg-gray-50 transition-colors">
+                        <span class="font-semibold text-navy pr-4">What if we're not using Kubernetes? Can you still help?</span>
+                        <i class="fas fa-chevron-down faq-icon text-blue-primary transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-answer overflow-hidden transition-all duration-300">
+                        <div class="px-6 pb-4 text-gray-600">
+                            Yes. <strong>Kubernetes isn't required.</strong> We assess your current architecture and recommend the best path forward. For some companies, managed services (ECS, App Engine, Lambda) are better than self-managed Kubernetes. We're platform-agnostic and recommend what's right for your situation, not what we prefer.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item bg-slate-bg rounded-lg border border-gray-200">
+                    <button class="faq-question w-full text-left px-6 py-4 flex items-center justify-between hover:bg-gray-50 transition-colors">
+                        <span class="font-semibold text-navy pr-4">Can you help with application development, or only infrastructure?</span>
+                        <i class="fas fa-chevron-down faq-icon text-blue-primary transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-answer overflow-hidden transition-all duration-300">
+                        <div class="px-6 pb-4 text-gray-600">
+                            <strong>Only infrastructure and DevOps.</strong> We don't build apps or business logic. We build the platform that runs your apps reliably and efficiently. Think of us as the foundation—you build the house.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item bg-slate-bg rounded-lg border border-gray-200">
+                    <button class="faq-question w-full text-left px-6 py-4 flex items-center justify-between hover:bg-gray-50 transition-colors">
+                        <span class="font-semibold text-navy pr-4">Do you work with legacy systems (monoliths, on-prem)?</span>
+                        <i class="fas fa-chevron-down faq-icon text-blue-primary transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-answer overflow-hidden transition-all duration-300">
+                        <div class="px-6 pb-4 text-gray-600">
+                            Yes. We've migrated monoliths to microservices, moved on-prem systems to cloud, and managed hybrid setups. We assess your current state and create phased migration plans that minimize risk and downtime.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing & Engagement -->
+    <section id="pricing" class="py-16 bg-slate-bg">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-bold text-navy mb-8">Pricing & Engagement</h2>
+            
+            <div class="space-y-4">
+                <div class="faq-item bg-white rounded-lg border border-gray-200">
+                    <button class="faq-question w-full text-left px-6 py-4 flex items-center justify-between hover:bg-gray-50 transition-colors">
+                        <span class="font-semibold text-navy pr-4">How much does everything cost?</span>
+                        <i class="fas fa-chevron-down faq-icon text-blue-primary transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-answer overflow-hidden transition-all duration-300">
+                        <div class="px-6 pb-4 text-gray-600">
+                            <ul class="space-y-2">
+                                <li><strong>Infrastructure Audit:</strong> Contact us for quote (one-time, 7-10 days)</li>
+                                <li><strong>DevOps Setup:</strong> Custom pricing based on scope (project-based, 8-12 weeks)</li>
+                                <li><strong>Managed DevOps:</strong> Depends on SLA tier and infrastructure size (monthly retainer)</li>
+                                <li><strong>DevSecOps:</strong> Project-based pricing (4-8 weeks)</li>
+                                <li><strong>Cost Optimization:</strong> ROI-based pricing tied to savings (2-4 weeks)</li>
+                            </ul>
+                            <p class="mt-3 text-sm">We provide fixed quotes upfront. No hidden costs.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item bg-white rounded-lg border border-gray-200">
+                    <button class="faq-question w-full text-left px-6 py-4 flex items-center justify-between hover:bg-gray-50 transition-colors">
+                        <span class="font-semibold text-navy pr-4">Are there hidden costs?</span>
+                        <i class="fas fa-chevron-down faq-icon text-blue-primary transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-answer overflow-hidden transition-all duration-300">
+                        <div class="px-6 pb-4 text-gray-600">
+                            <strong>No.</strong> We quote the full scope upfront. Additional costs only if scope changes—and we'll notify you and get approval before proceeding. You'll always know exactly what you're paying for.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item bg-white rounded-lg border border-gray-200">
+                    <button class="faq-question w-full text-left px-6 py-4 flex items-center justify-between hover:bg-gray-50 transition-colors">
+                        <span class="font-semibold text-navy pr-4">What if we can only afford some services?</span>
+                        <i class="fas fa-chevron-down faq-icon text-blue-primary transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-answer overflow-hidden transition-all duration-300">
+                        <div class="px-6 pb-4 text-gray-600">
+                            Start with an <strong>Infrastructure Audit</strong>. The audit recommendations will help you prioritize what to tackle first. Many teams do audit first, then DevOps Setup in phases, then transition to Managed when ready. We're flexible and work within your budget constraints. <a href="contact.html" class="text-blue-primary hover:text-emerald-primary font-semibold">Contact us to discuss pricing.</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item bg-white rounded-lg border border-gray-200">
+                    <button class="faq-question w-full text-left px-6 py-4 flex items-center justify-between hover:bg-gray-50 transition-colors">
+                        <span class="font-semibold text-navy pr-4">Do you offer discounts for long-term commitments?</span>
+                        <i class="fas fa-chevron-down faq-icon text-blue-primary transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-answer overflow-hidden transition-all duration-300">
+                        <div class="px-6 pb-4 text-gray-600">
+                            Yes. <strong>Managed DevOps 6-12 month commitments get 10-15% discount.</strong> Audit + Setup + Managed combo deals also available. Contact us to discuss your specific needs and timeline.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item bg-white rounded-lg border border-gray-200">
+                    <button class="faq-question w-full text-left px-6 py-4 flex items-center justify-between hover:bg-gray-50 transition-colors">
+                        <span class="font-semibold text-navy pr-4">What happens if we want to switch vendors or go in-house?</span>
+                        <i class="fas fa-chevron-down faq-icon text-blue-primary transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-answer overflow-hidden transition-all duration-300">
+                        <div class="px-6 pb-4 text-gray-600">
+                            <strong>No problem. No lock-in.</strong> We fully hand over everything. We provide 2-4 weeks of overlap and training to ensure your team can operate independently. You own all the code, documentation, and access. Success for us means making ourselves unnecessary.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Onboarding & Timeline -->
+    <section id="onboarding" class="py-16 bg-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-bold text-navy mb-8">Onboarding & Timeline</h2>
+            
+            <div class="space-y-4">
+                <div class="faq-item bg-slate-bg rounded-lg border border-gray-200">
+                    <button class="faq-question w-full text-left px-6 py-4 flex items-center justify-between hover:bg-gray-50 transition-colors">
+                        <span class="font-semibold text-navy pr-4">How long does onboarding take?</span>
+                        <i class="fas fa-chevron-down faq-icon text-blue-primary transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-answer overflow-hidden transition-all duration-300">
+                        <div class="px-6 pb-4 text-gray-600">
+                            <ul class="space-y-1">
+                                <li><strong>Audit:</strong> 7-10 days total</li>
+                                <li><strong>DevOps Setup:</strong> 8-12 weeks</li>
+                                <li><strong>Managed DevOps:</strong> 2-4 weeks (knowledge transfer + stabilization)</li>
+                            </ul>
+                            <p class="mt-3">Timelines depend on scope and your team's availability for collaboration.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item bg-slate-bg rounded-lg border border-gray-200">
+                    <button class="faq-question w-full text-left px-6 py-4 flex items-center justify-between hover:bg-gray-50 transition-colors">
+                        <span class="font-semibold text-navy pr-4">How much time do we need to spend?</span>
+                        <i class="fas fa-chevron-down faq-icon text-blue-primary transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-answer overflow-hidden transition-all duration-300">
+                        <div class="px-6 pb-4 text-gray-600">
+                            <ul class="space-y-1">
+                                <li><strong>Audit:</strong> 2-3 hours total (kickoff + presentation)</li>
+                                <li><strong>Setup:</strong> 5-10 hours/week for knowledge transfer and pair programming</li>
+                                <li><strong>Managed:</strong> Minimal—we operate independently</li>
+                            </ul>
+                            <p class="mt-3">You don't need dedicated DevOps staff. We handle the heavy lifting.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item bg-slate-bg rounded-lg border border-gray-200">
+                    <button class="faq-question w-full text-left px-6 py-4 flex items-center justify-between hover:bg-gray-50 transition-colors">
+                        <span class="font-semibold text-navy pr-4">What if my team is too busy?</span>
+                        <i class="fas fa-chevron-down faq-icon text-blue-primary transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-answer overflow-hidden transition-all duration-300">
+                        <div class="px-6 pb-4 text-gray-600">
+                            We can work independently with minimal input. But <strong>knowledge transfer is important for long-term success.</strong> We can record sessions, document everything, and work asynchronously. We adapt to your schedule.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Security & Compliance -->
+    <section id="security" class="py-16 bg-slate-bg">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-bold text-navy mb-8">Security & Compliance</h2>
+            
+            <div class="space-y-4">
+                <div class="faq-item bg-white rounded-lg border border-gray-200">
+                    <button class="faq-question w-full text-left px-6 py-4 flex items-center justify-between hover:bg-gray-50 transition-colors">
+                        <span class="font-semibold text-navy pr-4">Are you SOC 2 certified?</span>
+                        <i class="fas fa-chevron-down faq-icon text-blue-primary transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-answer overflow-hidden transition-all duration-300">
+                        <div class="px-6 pb-4 text-gray-600">
+                            <strong>Yes, SOC 2 Type II certified.</strong> We also support HIPAA, PCI-DSS, and GDPR compliance requirements. We can provide our certification reports and participate in your compliance audits.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item bg-white rounded-lg border border-gray-200">
+                    <button class="faq-question w-full text-left px-6 py-4 flex items-center justify-between hover:bg-gray-50 transition-colors">
+                        <span class="font-semibold text-navy pr-4">How do you handle access to our infrastructure?</span>
+                        <i class="fas fa-chevron-down faq-icon text-blue-primary transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-answer overflow-hidden transition-all duration-300">
+                        <div class="px-6 pb-4 text-gray-600">
+                            We use <strong>temporary, time-limited credentials</strong> with just-in-time access. All actions are logged and auditable. You can revoke access anytime. We never store credentials on our machines. We follow principle of least privilege—only the access needed for specific tasks.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item bg-white rounded-lg border border-gray-200">
+                    <button class="faq-question w-full text-left px-6 py-4 flex items-center justify-between hover:bg-gray-50 transition-colors">
+                        <span class="font-semibold text-navy pr-4">Is my data safe with you?</span>
+                        <i class="fas fa-chevron-down faq-icon text-blue-primary transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-answer overflow-hidden transition-all duration-300">
+                        <div class="px-6 pb-4 text-gray-600">
+                            Yes. <strong>Encryption in transit and at rest.</strong> We have zero access to application data—only infrastructure and DevOps access. We sign NDAs and comply with your security policies. All communications encrypted. SOC 2 Type II certified operations.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item bg-white rounded-lg border border-gray-200">
+                    <button class="faq-question w-full text-left px-6 py-4 flex items-center justify-between hover:bg-gray-50 transition-colors">
+                        <span class="font-semibold text-navy pr-4">Will you help with compliance audits (SOC 2, HIPAA, PCI-DSS)?</span>
+                        <i class="fas fa-chevron-down faq-icon text-blue-primary transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-answer overflow-hidden transition-all duration-300">
+                        <div class="px-6 pb-4 text-gray-600">
+                            Yes. We design infrastructure with compliance in mind from day one. If auditors have questions, we can participate in audit calls and explain our implementations. We've helped 10+ startups pass SOC 2, HIPAA, and PCI-DSS audits.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SLA & Support -->
+    <section id="sla" class="py-16 bg-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-bold text-navy mb-8">SLA & Support</h2>
+            
+            <div class="space-y-4">
+                <div class="faq-item bg-slate-bg rounded-lg border border-gray-200">
+                    <button class="faq-question w-full text-left px-6 py-4 flex items-center justify-between hover:bg-gray-50 transition-colors">
+                        <span class="font-semibold text-navy pr-4">What's your uptime guarantee?</span>
+                        <i class="fas fa-chevron-down faq-icon text-blue-primary transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-answer overflow-hidden transition-all duration-300">
+                        <div class="px-6 pb-4 text-gray-600">
+                            For Managed DevOps:
+                            <ul class="mt-2 space-y-1">
+                                <li><strong>Standard:</strong> 99.5% uptime SLA</li>
+                                <li><strong>Premium:</strong> 99.9% uptime SLA</li>
+                                <li><strong>Enterprise:</strong> 99.99% uptime SLA</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item bg-slate-bg rounded-lg border border-gray-200">
+                    <button class="faq-question w-full text-left px-6 py-4 flex items-center justify-between hover:bg-gray-50 transition-colors">
+                        <span class="font-semibold text-navy pr-4">What happens if you miss your SLA?</span>
+                        <i class="fas fa-chevron-down faq-icon text-blue-primary transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-answer overflow-hidden transition-all duration-300">
+                        <div class="px-6 pb-4 text-gray-600">
+                            We provide <strong>service credits (5-25% refund depending on tier).</strong> We take reliability seriously—it's our core business. In 3 years, we've only missed SLA twice, and both times customers received full credit.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item bg-slate-bg rounded-lg border border-gray-200">
+                    <button class="faq-question w-full text-left px-6 py-4 flex items-center justify-between hover:bg-gray-50 transition-colors">
+                        <span class="font-semibold text-navy pr-4">Do you provide 24/7 support?</span>
+                        <i class="fas fa-chevron-down faq-icon text-blue-primary transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-answer overflow-hidden transition-all duration-300">
+                        <div class="px-6 pb-4 text-gray-600">
+                            <strong>Yes, for Managed DevOps customers.</strong> Audit and Setup customers get business hours support (email/Slack, Mon-Fri 10 AM-6 PM IST). 24/7 on-call is available as add-on for project-based engagements.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item bg-slate-bg rounded-lg border border-gray-200">
+                    <button class="faq-question w-full text-left px-6 py-4 flex items-center justify-between hover:bg-gray-50 transition-colors">
+                        <span class="font-semibold text-navy pr-4">What if there's an emergency?</span>
+                        <i class="fas fa-chevron-down faq-icon text-blue-primary transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-answer overflow-hidden transition-all duration-300">
+                        <div class="px-6 pb-4 text-gray-600">
+                            <ul class="space-y-2">
+                                <li><strong>P1 incidents (total outage):</strong> Response in <5 minutes (Enterprise tier), <15 min (Premium), <1 hour (Standard)</li>
+                                <li><strong>P2 incidents (degraded performance):</strong> Response in <30 min–1 hour</li>
+                                <li><strong>P3 (minor issue):</strong> Response in <1-4 hours</li>
+                            </ul>
+                            <p class="mt-3">We page on-call immediately for P1 incidents. PagerDuty integration ensures no alerts are missed.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technical -->
+    <section id="technical" class="py-16 bg-slate-bg">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-bold text-navy mb-8">Technical & Implementation</h2>
+            
+            <div class="space-y-4">
+                <div class="faq-item bg-white rounded-lg border border-gray-200">
+                    <button class="faq-question w-full text-left px-6 py-4 flex items-center justify-between hover:bg-gray-50 transition-colors">
+                        <span class="font-semibold text-navy pr-4">What tools do you use?</span>
+                        <i class="fas fa-chevron-down faq-icon text-blue-primary transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-answer overflow-hidden transition-all duration-300">
+                        <div class="px-6 pb-4 text-gray-600">
+                            <strong>Industry-standard tools, not proprietary software:</strong>
+                            <ul class="mt-2 space-y-1 text-sm">
+                                <li>• <strong>Orchestration:</strong> Kubernetes (EKS, AKS, GKE), Docker, Helm</li>
+                                <li>• <strong>CI/CD:</strong> GitHub Actions, GitLab CI, ArgoCD</li>
+                                <li>• <strong>Monitoring:</strong> Prometheus, Grafana, CloudWatch, Datadog</li>
+                                <li>• <strong>Logging:</strong> ELK Stack, Loki, CloudWatch Logs</li>
+                                <li>• <strong>Security:</strong> Vault, OPA, SonarQube, Trivy</li>
+                                <li>• <strong>IaC:</strong> Terraform, CloudFormation, Pulumi</li>
+                            </ul>
+                            <p class="mt-3">See our <a href="services.html" class="text-blue-primary hover:underline">Services page</a> for full list.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item bg-white rounded-lg border border-gray-200">
+                    <button class="faq-question w-full text-left px-6 py-4 flex items-center justify-between hover:bg-gray-50 transition-colors">
+                        <span class="font-semibold text-navy pr-4">Can we use our own tools?</span>
+                        <i class="fas fa-chevron-down faq-icon text-blue-primary transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-answer overflow-hidden transition-all duration-300">
+                        <div class="px-6 pb-4 text-gray-600">
+                            Maybe. <strong>If your tools fit the architecture, we'll integrate them.</strong> If they're incompatible or create technical debt, we'll recommend alternatives with clear reasoning. We're flexible but won't compromise on reliability.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item bg-white rounded-lg border border-gray-200">
+                    <button class="faq-question w-full text-left px-6 py-4 flex items-center justify-between hover:bg-gray-50 transition-colors">
+                        <span class="font-semibold text-navy pr-4">Do you manage our cloud costs?</span>
+                        <i class="fas fa-chevron-down faq-icon text-blue-primary transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-answer overflow-hidden transition-all duration-300">
+                        <div class="px-6 pb-4 text-gray-600">
+                            <strong>Yes.</strong> As part of Managed DevOps or as a standalone <strong>Cloud Cost Optimization</strong> service. We identify waste, implement rightsizing, reserved instances, auto-scaling, and Spot instances. Typical savings: 35-50%. Pricing is tied to the savings we deliver.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item bg-white rounded-lg border border-gray-200">
+                    <button class="faq-question w-full text-left px-6 py-4 flex items-center justify-between hover:bg-gray-50 transition-colors">
+                        <span class="font-semibold text-navy pr-4">Can you help with multi-region setup?</span>
+                        <i class="fas fa-chevron-down faq-icon text-blue-primary transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-answer overflow-hidden transition-all duration-300">
+                        <div class="px-6 pb-4 text-gray-600">
+                            <strong>Yes, that's one of our strengths.</strong> We've implemented multi-region for 20+ companies. We can set up active-passive or active-active based on your needs, RTO/RPO targets, and budget. See our <a href="case-studies.html#saas" class="text-blue-primary hover:underline">SaaS case study</a> for example.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item bg-white rounded-lg border border-gray-200">
+                    <button class="faq-question w-full text-left px-6 py-4 flex items-center justify-between hover:bg-gray-50 transition-colors">
+                        <span class="font-semibold text-navy pr-4">What about disaster recovery?</span>
+                        <i class="fas fa-chevron-down faq-icon text-blue-primary transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-answer overflow-hidden transition-all duration-300">
+                        <div class="px-6 pb-4 text-gray-600">
+                            Yes. We design backup strategy, define RPO/RTO targets, implement failover procedures, and <strong>test them regularly</strong>. We run quarterly disaster recovery drills for Enterprise tier customers. Documentation and runbooks included.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Still have questions? -->
+    <section class="py-20 bg-gradient-to-br from-navy via-blue-900 to-navy-light text-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-4xl font-bold mb-4">Still Have Questions?</h2>
+            <p class="text-xl text-gray-300 mb-8">
+                We're here to help. Schedule a free consultation or send us a message.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="contact.html" class="inline-flex items-center justify-center px-8 py-4 bg-gradient-to-r from-emerald-primary to-blue-primary text-white font-bold rounded-lg hover:scale-105 transition-transform duration-300 shadow-xl">
+                    Contact Us <i class="fas fa-arrow-right ml-2"></i>
+                </a>
+                <a href="audit.html" class="inline-flex items-center justify-center px-8 py-4 bg-white/10 backdrop-blur-sm text-white font-semibold rounded-lg hover:bg-white/20 transition-colors duration-300 border border-white/20">
+                    Book Free Audit <i class="fas fa-calendar ml-2"></i>
+                </a>
+            </div>
+            
+            <div class="mt-8 text-sm text-gray-400">
+                Or email us directly at <a href="mailto:support@infraedge.io" class="text-emerald-primary hover:underline">support@infraedge.io</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-navy text-gray-300 py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
+                <div>
+                    <div class="flex items-center space-x-2 mb-6">
+                        <div class="w-10 h-10 bg-gradient-to-br from-blue-primary to-emerald-primary rounded-lg flex items-center justify-center">
+                            <i class="fas fa-cube text-white text-xl"></i>
+                        </div>
+                        <span class="text-2xl font-bold text-white">InfraEdge</span>
+                    </div>
+                    <p class="text-sm mb-6">Infrastructure engineering for startups scaling from Seed to Series B.</p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors"><i class="fab fa-linkedin text-xl"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors"><i class="fab fa-github text-xl"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors"><i class="fab fa-twitter text-xl"></i></a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h3 class="text-white font-semibold mb-4">Services</h3>
+                    <ul class="space-y-3 text-sm">
+                        <li><a href="audit.html" class="hover:text-white transition-colors">Infrastructure Audit</a></li>
+                        <li><a href="services.html#devops-setup" class="hover:text-white transition-colors">DevOps Setup</a></li>
+                        <li><a href="managed-devops.html" class="hover:text-white transition-colors">Managed DevOps</a></li>
+                        <li><a href="services.html#devsecops" class="hover:text-white transition-colors">DevSecOps</a></li>
+                        <li><a href="services.html#cost-optimization" class="hover:text-white transition-colors">Cloud Cost Optimization</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="text-white font-semibold mb-4">Company</h3>
+                    <ul class="space-y-3 text-sm">
+                        <li><a href="about.html" class="hover:text-white transition-colors">About</a></li>
+                        <li><a href="case-studies.html" class="hover:text-white transition-colors">Case Studies</a></li>
+                        <li><a href="contact.html" class="hover:text-white transition-colors">Contact</a></li>
+                        <li><a href="faq.html" class="hover:text-white transition-colors">FAQ</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="text-white font-semibold mb-4">Legal & Contact</h3>
+                    <ul class="space-y-3 text-sm">
+                        <li><a href="#" class="hover:text-white transition-colors">Privacy Policy</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Terms of Service</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Security Policy</a></li>
+                        <li class="pt-2"><a href="mailto:support@infraedge.io" class="text-blue-primary hover:text-emerald-primary transition-colors">support@infraedge.io</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-700 pt-8 text-sm text-center text-gray-400">
+                <p>&copy; 2026 InfraEdge. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

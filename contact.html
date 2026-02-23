@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact – Schedule Free Infrastructure Consultation | InfraEdge</title>
+    <meta name="description" content="Schedule a free 30-minute infrastructure consultation. Talk to DevOps experts about your cloud infrastructure challenges. No sales pitch, just technical conversation.">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        navy: '#0F172A',
+                        'navy-light': '#1E293B',
+                        'blue-primary': '#3B82F6',
+                        'emerald-primary': '#10B981',
+                        'slate-bg': '#F8FAFC',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+</head>
+<body class="font-sans antialiased bg-white text-gray-900">
+
+    <!-- Header -->
+    <header id="header" class="fixed top-0 left-0 right-0 bg-white z-50 transition-shadow duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <a href="index.html" class="flex items-center space-x-2">
+                    <div class="w-10 h-10 bg-gradient-to-br from-blue-primary to-emerald-primary rounded-lg flex items-center justify-center">
+                        <i class="fas fa-cube text-white text-xl"></i>
+                    </div>
+                    <span class="text-2xl font-bold text-navy">InfraEdge</span>
+                </a>
+
+                <nav class="hidden lg:flex items-center space-x-8">
+                    <a href="index.html" class="text-gray-600 hover:text-blue-primary transition-colors">Home</a>
+                    <a href="services.html" class="text-gray-600 hover:text-blue-primary transition-colors">Services</a>
+                    <a href="case-studies.html" class="text-gray-600 hover:text-blue-primary transition-colors">Case Studies</a>
+                    <a href="about.html" class="text-gray-600 hover:text-blue-primary transition-colors">About</a>
+                    <a href="contact.html" class="text-navy font-medium hover:text-blue-primary transition-colors">Contact</a>
+                    <a href="faq.html" class="text-gray-600 hover:text-blue-primary transition-colors">FAQ</a>
+                </nav>
+
+                <a href="audit.html" class="hidden lg:inline-flex items-center px-6 py-3 bg-gradient-to-r from-navy to-blue-primary text-white font-semibold rounded-lg hover:scale-105 transition-transform duration-300 shadow-lg">
+                    Book Free Audit
+                </a>
+
+                <button id="mobile-menu-btn" class="lg:hidden text-navy text-2xl">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+
+        <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-gray-200">
+            <div class="px-4 py-4 space-y-4">
+                <a href="index.html" class="block text-gray-600 py-2">Home</a>
+                <a href="services.html" class="block text-gray-600 py-2">Services</a>
+                <a href="case-studies.html" class="block text-gray-600 py-2">Case Studies</a>
+                <a href="about.html" class="block text-gray-600 py-2">About</a>
+                <a href="contact.html" class="block text-navy font-medium py-2">Contact</a>
+                <a href="faq.html" class="block text-gray-600 py-2">FAQ</a>
+                <a href="audit.html" class="block bg-gradient-to-r from-navy to-blue-primary text-white font-semibold rounded-lg px-6 py-3 text-center mt-4">
+                    Book Free Audit
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="pt-32 pb-12 bg-gradient-to-br from-navy via-navy-light to-navy text-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h1 class="text-5xl lg:text-6xl font-bold mb-6" style="letter-spacing: -0.5px;">
+                Let's Talk About Your Infrastructure
+            </h1>
+            <p class="text-xl text-gray-300">
+                Schedule a free 30-minute consultation. No pressure, no sales pitch—just technical conversation.
+            </p>
+        </div>
+    </section>
+
+    <!-- Contact Form & Info -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-12">
+                <!-- Contact Form -->
+                <div>
+                    <div class="bg-slate-bg rounded-2xl p-8 shadow-lg">
+                        <h2 class="text-3xl font-bold text-navy mb-6">Send Us a Message</h2>
+                        
+                        <form id="contact-form" class="space-y-6">
+                            <div>
+                                <label for="name" class="block text-sm font-semibold text-navy mb-2">Full Name *</label>
+                                <input type="text" id="name" name="name" required 
+                                       class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-primary focus:border-blue-primary transition-all"
+                                       placeholder="John Doe">
+                            </div>
+                            
+                            <div>
+                                <label for="email" class="block text-sm font-semibold text-navy mb-2">Email Address *</label>
+                                <input type="email" id="email" name="email" required 
+                                       class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-primary focus:border-blue-primary transition-all"
+                                       placeholder="john@company.com">
+                            </div>
+                            
+                            <div>
+                                <label for="company" class="block text-sm font-semibold text-navy mb-2">Company Name *</label>
+                                <input type="text" id="company" name="company" required 
+                                       class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-primary focus:border-blue-primary transition-all"
+                                       placeholder="Acme Inc.">
+                            </div>
+                            
+                            <div>
+                                <label for="team_size" class="block text-sm font-semibold text-navy mb-2">Team Size</label>
+                                <select id="team_size" name="team_size" 
+                                        class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-primary focus:border-blue-primary transition-all">
+                                    <option value="">Select team size</option>
+                                    <option value="1-10">1-10 engineers</option>
+                                    <option value="11-25">11-25 engineers</option>
+                                    <option value="26-50">26-50 engineers</option>
+                                    <option value="50+">50+ engineers</option>
+                                </select>
+                            </div>
+                            
+                            <div>
+                                <label class="block text-sm font-semibold text-navy mb-2">Current Cloud Provider</label>
+                                <div class="space-y-2">
+                                    <label class="flex items-center space-x-3 cursor-pointer">
+                                        <input type="checkbox" name="cloud_provider" value="AWS" class="w-5 h-5 text-blue-primary border-gray-300 rounded focus:ring-blue-primary">
+                                        <span class="text-gray-700">AWS</span>
+                                    </label>
+                                    <label class="flex items-center space-x-3 cursor-pointer">
+                                        <input type="checkbox" name="cloud_provider" value="Azure" class="w-5 h-5 text-blue-primary border-gray-300 rounded focus:ring-blue-primary">
+                                        <span class="text-gray-700">Azure</span>
+                                    </label>
+                                    <label class="flex items-center space-x-3 cursor-pointer">
+                                        <input type="checkbox" name="cloud_provider" value="GCP" class="w-5 h-5 text-blue-primary border-gray-300 rounded focus:ring-blue-primary">
+                                        <span class="text-gray-700">GCP</span>
+                                    </label>
+                                    <label class="flex items-center space-x-3 cursor-pointer">
+                                        <input type="checkbox" name="cloud_provider" value="Multi-cloud" class="w-5 h-5 text-blue-primary border-gray-300 rounded focus:ring-blue-primary">
+                                        <span class="text-gray-700">Multi-cloud</span>
+                                    </label>
+                                    <label class="flex items-center space-x-3 cursor-pointer">
+                                        <input type="checkbox" name="cloud_provider" value="Not yet" class="w-5 h-5 text-blue-primary border-gray-300 rounded focus:ring-blue-primary">
+                                        <span class="text-gray-700">Not yet on cloud</span>
+                                    </label>
+                                </div>
+                            </div>
+                            
+                            <div>
+                                <label for="challenge" class="block text-sm font-semibold text-navy mb-2">Biggest Infrastructure Challenge *</label>
+                                <textarea id="challenge" name="challenge" required rows="4" 
+                                          class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-primary focus:border-blue-primary transition-all"
+                                          placeholder="Tell us about your main infrastructure pain points..."></textarea>
+                            </div>
+                            
+                            <div>
+                                <label class="block text-sm font-semibold text-navy mb-2">What interests you?</label>
+                                <div class="space-y-2">
+                                    <label class="flex items-center space-x-3 cursor-pointer">
+                                        <input type="checkbox" name="interests" value="Infrastructure Audit" class="w-5 h-5 text-blue-primary border-gray-300 rounded focus:ring-blue-primary">
+                                        <span class="text-gray-700">Infrastructure Audit</span>
+                                    </label>
+                                    <label class="flex items-center space-x-3 cursor-pointer">
+                                        <input type="checkbox" name="interests" value="DevOps Setup" class="w-5 h-5 text-blue-primary border-gray-300 rounded focus:ring-blue-primary">
+                                        <span class="text-gray-700">DevOps Setup</span>
+                                    </label>
+                                    <label class="flex items-center space-x-3 cursor-pointer">
+                                        <input type="checkbox" name="interests" value="Managed DevOps" class="w-5 h-5 text-blue-primary border-gray-300 rounded focus:ring-blue-primary">
+                                        <span class="text-gray-700">Managed DevOps</span>
+                                    </label>
+                                    <label class="flex items-center space-x-3 cursor-pointer">
+                                        <input type="checkbox" name="interests" value="Cost Optimization" class="w-5 h-5 text-blue-primary border-gray-300 rounded focus:ring-blue-primary">
+                                        <span class="text-gray-700">Cloud Cost Optimization</span>
+                                    </label>
+                                    <label class="flex items-center space-x-3 cursor-pointer">
+                                        <input type="checkbox" name="interests" value="Security" class="w-5 h-5 text-blue-primary border-gray-300 rounded focus:ring-blue-primary">
+                                        <span class="text-gray-700">DevSecOps & Security</span>
+                                    </label>
+                                </div>
+                            </div>
+                            
+                            <div>
+                                <label for="best_time" class="block text-sm font-semibold text-navy mb-2">Best time to call?</label>
+                                <select id="best_time" name="best_time" 
+                                        class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-primary focus:border-blue-primary transition-all">
+                                    <option value="">Select timeframe</option>
+                                    <option value="This week">This week</option>
+                                    <option value="Next week">Next week</option>
+                                    <option value="Next month">Next month</option>
+                                </select>
+                            </div>
+                            
+                            <div>
+                                <label class="flex items-start space-x-3 cursor-pointer">
+                                    <input type="checkbox" name="opt_in" class="w-5 h-5 text-blue-primary border-gray-300 rounded focus:ring-blue-primary mt-1">
+                                    <span class="text-sm text-gray-600">I agree to receive occasional infrastructure tips and updates from InfraEdge</span>
+                                </label>
+                            </div>
+                            
+                            <button type="submit" class="w-full bg-gradient-to-r from-navy to-blue-primary text-white font-bold py-4 rounded-lg hover:scale-105 transition-transform duration-300 shadow-lg">
+                                Send Message <i class="fas fa-paper-plane ml-2"></i>
+                            </button>
+                            
+                            <p class="text-sm text-gray-500 text-center">
+                                We'll respond within 24 hours. <a href="#" class="text-blue-primary hover:underline">Privacy Policy</a>
+                            </p>
+                        </form>
+                    </div>
+                </div>
+                
+                <!-- Contact Info & Schedule -->
+                <div class="space-y-8">
+                    <!-- Team Support Image -->
+                    <div class="rounded-2xl overflow-hidden shadow-xl">
+                        <img src="images/support-team.jpg" alt="Our support team ready to help" class="w-full h-64 object-cover">
+                        <div class="bg-navy text-white p-6">
+                            <h3 class="text-xl font-bold mb-2">We're Here to Help</h3>
+                            <p class="text-gray-300 text-sm">Our team responds within 24 hours. For urgent infrastructure issues, we're available 24/7 for existing clients.</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Calendar Booking -->
+                    <div class="bg-gradient-to-br from-blue-primary to-emerald-primary rounded-2xl p-8 text-white shadow-xl">
+                        <h3 class="text-2xl font-bold mb-4">Schedule a Call Directly</h3>
+                        <p class="mb-6 text-blue-50">
+                            Pick a time that works for you. We'll call you for a 30-minute technical discussion.
+                        </p>
+                        <a href="#calendly" class="inline-flex items-center px-6 py-3 bg-white text-blue-primary font-bold rounded-lg hover:bg-gray-100 transition-colors">
+                            <i class="fas fa-calendar-check mr-2"></i> View Available Times
+                        </a>
+                        
+                        <!-- Placeholder for Calendly -->
+                        <div id="calendly" class="mt-8 bg-white/10 backdrop-blur-sm rounded-lg p-6 text-center">
+                            <p class="text-sm text-blue-50">
+                                Calendly integration would be embedded here.<br>
+                                <span class="text-xs">For demo purposes, this is a placeholder.</span>
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <!-- Contact Methods -->
+                    <div class="grid md:grid-cols-3 gap-6">
+                        <div class="bg-slate-bg rounded-xl p-6 text-center">
+                            <div class="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                                <i class="fas fa-envelope text-blue-primary text-xl"></i>
+                            </div>
+                            <h4 class="font-semibold text-navy mb-2">Email</h4>
+                            <p class="text-sm text-gray-600 mb-3">Response within 24 hours</p>
+                            <a href="mailto:support@infraedge.io" class="text-blue-primary hover:text-emerald-primary font-semibold text-sm">
+                                support@infraedge.io
+                            </a>
+                        </div>
+                        
+                        <div class="bg-slate-bg rounded-xl p-6 text-center">
+                            <div class="w-12 h-12 bg-emerald-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                                <i class="fas fa-phone text-emerald-primary text-xl"></i>
+                            </div>
+                            <h4 class="font-semibold text-navy mb-2">Phone</h4>
+                            <p class="text-sm text-gray-600 mb-3">Mon-Fri, 10 AM–6 PM IST</p>
+                            <a href="tel:+919999999999" class="text-blue-primary hover:text-emerald-primary font-semibold text-sm">
+                                +91 99999 99999
+                            </a>
+                        </div>
+                        
+                        <div class="bg-slate-bg rounded-xl p-6 text-center">
+                            <div class="w-12 h-12 bg-purple-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                                <i class="fab fa-linkedin text-purple-600 text-xl"></i>
+                            </div>
+                            <h4 class="font-semibold text-navy mb-2">LinkedIn</h4>
+                            <p class="text-sm text-gray-600 mb-3">Connect with our team</p>
+                            <a href="#" class="text-blue-primary hover:text-emerald-primary font-semibold text-sm">
+                                Visit Profile
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <!-- FAQ Quick Links -->
+                    <div class="bg-slate-bg rounded-xl p-6">
+                        <h4 class="font-semibold text-navy mb-4">Quick Answers</h4>
+                        <ul class="space-y-3 text-sm">
+                            <li>
+                                <a href="faq.html#cost" class="flex items-start space-x-2 text-gray-700 hover:text-blue-primary transition-colors">
+                                    <i class="fas fa-question-circle text-blue-primary mt-1"></i>
+                                    <span>How much does a consultation cost?</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="faq.html#sales" class="flex items-start space-x-2 text-gray-700 hover:text-blue-primary transition-colors">
+                                    <i class="fas fa-question-circle text-blue-primary mt-1"></i>
+                                    <span>Will there be a sales pitch?</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="faq.html#duration" class="flex items-start space-x-2 text-gray-700 hover:text-blue-primary transition-colors">
+                                    <i class="fas fa-question-circle text-blue-primary mt-1"></i>
+                                    <span>How long is the call?</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="faq.html#services" class="flex items-start space-x-2 text-gray-700 hover:text-blue-primary transition-colors">
+                                    <i class="fas fa-question-circle text-blue-primary mt-1"></i>
+                                    <span>What's the difference between your services?</span>
+                                </a>
+                            </li>
+                        </ul>
+                        <a href="faq.html" class="inline-flex items-center text-blue-primary font-semibold hover:text-emerald-primary mt-4">
+                            View All FAQs <i class="fas fa-arrow-right ml-2"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trust Indicators -->
+    <section class="py-16 bg-slate-bg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-3 gap-8 text-center">
+                <div>
+                    <div class="text-4xl font-bold text-navy mb-2">
+                        <i class="fas fa-clock text-blue-primary"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-navy mb-2">24-Hour Response</h3>
+                    <p class="text-gray-600">We'll get back to you within one business day</p>
+                </div>
+                <div>
+                    <div class="text-4xl font-bold text-navy mb-2">
+                        <i class="fas fa-shield-alt text-emerald-primary"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-navy mb-2">SOC 2 Certified</h3>
+                    <p class="text-gray-600">Your data is secure and confidential</p>
+                </div>
+                <div>
+                    <div class="text-4xl font-bold text-navy mb-2">
+                        <i class="fas fa-handshake text-purple-600"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-navy mb-2">No Pressure</h3>
+                    <p class="text-gray-600">Just honest technical conversation</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-navy text-gray-300 py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
+                <div>
+                    <div class="flex items-center space-x-2 mb-6">
+                        <div class="w-10 h-10 bg-gradient-to-br from-blue-primary to-emerald-primary rounded-lg flex items-center justify-center">
+                            <i class="fas fa-cube text-white text-xl"></i>
+                        </div>
+                        <span class="text-2xl font-bold text-white">InfraEdge</span>
+                    </div>
+                    <p class="text-sm mb-6">Infrastructure engineering for startups scaling from Seed to Series B.</p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors"><i class="fab fa-linkedin text-xl"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors"><i class="fab fa-github text-xl"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors"><i class="fab fa-twitter text-xl"></i></a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h3 class="text-white font-semibold mb-4">Services</h3>
+                    <ul class="space-y-3 text-sm">
+                        <li><a href="audit.html" class="hover:text-white transition-colors">Infrastructure Audit</a></li>
+                        <li><a href="services.html#devops-setup" class="hover:text-white transition-colors">DevOps Setup</a></li>
+                        <li><a href="managed-devops.html" class="hover:text-white transition-colors">Managed DevOps</a></li>
+                        <li><a href="services.html#devsecops" class="hover:text-white transition-colors">DevSecOps</a></li>
+                        <li><a href="services.html#cost-optimization" class="hover:text-white transition-colors">Cloud Cost Optimization</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="text-white font-semibold mb-4">Company</h3>
+                    <ul class="space-y-3 text-sm">
+                        <li><a href="about.html" class="hover:text-white transition-colors">About</a></li>
+                        <li><a href="case-studies.html" class="hover:text-white transition-colors">Case Studies</a></li>
+                        <li><a href="contact.html" class="hover:text-white transition-colors">Contact</a></li>
+                        <li><a href="faq.html" class="hover:text-white transition-colors">FAQ</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="text-white font-semibold mb-4">Legal & Contact</h3>
+                    <ul class="space-y-3 text-sm">
+                        <li><a href="#" class="hover:text-white transition-colors">Privacy Policy</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Terms of Service</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Security Policy</a></li>
+                        <li class="pt-2"><a href="mailto:support@infraedge.io" class="text-blue-primary hover:text-emerald-primary transition-colors">support@infraedge.io</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-700 pt-8 text-sm text-center text-gray-400">
+                <p>&copy; 2026 InfraEdge. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Free DevOps Resources – Infrastructure Audit Checklist & Kubernetes Guide | InfraEdge</title>
+    <meta name="description" content="Download free DevOps resources: comprehensive infrastructure audit checklist, Kubernetes best practices guide, and cloud cost optimization templates.">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        navy: '#0F172A',
+                        'navy-light': '#1E293B',
+                        'blue-primary': '#3B82F6',
+                        'emerald-primary': '#10B981',
+                        'slate-bg': '#F8FAFC',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+</head>
+<body class="font-sans antialiased bg-white text-gray-900">
+
+    <!-- Header -->
+    <header id="header" class="fixed top-0 left-0 right-0 bg-white z-50 transition-shadow duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <a href="index.html" class="flex items-center space-x-2">
+                    <div class="w-10 h-10 bg-gradient-to-br from-blue-primary to-emerald-primary rounded-lg flex items-center justify-center">
+                        <i class="fas fa-cube text-white text-xl"></i>
+                    </div>
+                    <span class="text-2xl font-bold text-navy">InfraEdge</span>
+                </a>
+
+                <nav class="hidden lg:flex items-center space-x-8">
+                    <a href="index.html" class="text-gray-600 hover:text-blue-primary transition-colors">Home</a>
+                    <a href="services.html" class="text-gray-600 hover:text-blue-primary transition-colors">Services</a>
+                    <a href="case-studies.html" class="text-gray-600 hover:text-blue-primary transition-colors">Case Studies</a>
+                    <a href="about.html" class="text-gray-600 hover:text-blue-primary transition-colors">About</a>
+                    <a href="contact.html" class="text-gray-600 hover:text-blue-primary transition-colors">Contact</a>
+                    <a href="faq.html" class="text-gray-600 hover:text-blue-primary transition-colors">FAQ</a>
+                </nav>
+
+                <a href="audit.html" class="hidden lg:inline-flex items-center px-6 py-3 bg-gradient-to-r from-navy to-blue-primary text-white font-semibold rounded-lg hover:scale-105 transition-transform duration-300 shadow-lg">
+                    Book Free Audit
+                </a>
+
+                <button id="mobile-menu-btn" class="lg:hidden text-navy text-2xl">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+
+        <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-gray-200">
+            <div class="px-4 py-4 space-y-4">
+                <a href="index.html" class="block text-gray-600 py-2">Home</a>
+                <a href="services.html" class="block text-gray-600 py-2">Services</a>
+                <a href="case-studies.html" class="block text-gray-600 py-2">Case Studies</a>
+                <a href="about.html" class="block text-gray-600 py-2">About</a>
+                <a href="contact.html" class="block text-gray-600 py-2">Contact</a>
+                <a href="faq.html" class="block text-gray-600 py-2">FAQ</a>
+                <a href="audit.html" class="block bg-gradient-to-r from-navy to-blue-primary text-white font-semibold rounded-lg px-6 py-3 text-center mt-4">
+                    Book Free Audit
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="pt-32 pb-20 bg-gradient-to-br from-navy via-navy-light to-navy text-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <div class="inline-flex items-center space-x-2 bg-white/10 backdrop-blur-sm px-4 py-2 rounded-full mb-6">
+                <i class="fas fa-download text-emerald-primary"></i>
+                <span class="text-sm font-medium">Free DevOps Resources</span>
+            </div>
+            
+            <h1 class="text-5xl lg:text-6xl font-bold leading-tight mb-6">
+                Production-Ready Infrastructure Resources
+            </h1>
+            
+            <p class="text-xl text-gray-300 mb-8 leading-relaxed max-w-2xl mx-auto">
+                Battle-tested checklists, guides, and templates from scaling 50+ startups. No fluff—just actionable infrastructure engineering knowledge.
+            </p>
+        </div>
+    </section>
+
+    <!-- Lead Magnet Resources -->
+    <section class="py-20 bg-slate-bg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-3 gap-8">
+                
+                <!-- Resource 1: Infrastructure Audit Checklist -->
+                <div class="bg-white rounded-2xl p-8 shadow-lg hover:shadow-xl transition-shadow duration-300 border border-gray-100">
+                    <div class="w-16 h-16 bg-gradient-to-br from-blue-primary to-emerald-primary rounded-xl flex items-center justify-center mb-6">
+                        <i class="fas fa-clipboard-check text-white text-2xl"></i>
+                    </div>
+                    
+                    <h3 class="text-2xl font-bold text-navy mb-4">Infrastructure Audit Checklist</h3>
+                    
+                    <p class="text-gray-600 mb-6 leading-relaxed">
+                        Step-by-step checklist covering CI/CD pipelines, Kubernetes health, security posture, monitoring coverage, and cloud cost analysis. Used by our team on 50+ audits.
+                    </p>
+                    
+                    <ul class="space-y-2 mb-8 text-sm text-gray-700">
+                        <li class="flex items-start"><i class="fas fa-check text-emerald-primary mt-1 mr-2"></i><span>85-point comprehensive audit framework</span></li>
+                        <li class="flex items-start"><i class="fas fa-check text-emerald-primary mt-1 mr-2"></i><span>Scoring matrix for prioritization</span></li>
+                        <li class="flex items-start"><i class="fas fa-check text-emerald-primary mt-1 mr-2"></i><span>Industry benchmark comparisons</span></li>
+                        <li class="flex items-start"><i class="fas fa-check text-emerald-primary mt-1 mr-2"></i><span>Executive summary template</span></li>
+                    </ul>
+                    
+                    <button onclick="openDownloadModal('audit-checklist')" class="w-full px-6 py-3 bg-navy text-white font-semibold rounded-lg hover:bg-navy-light transition-colors">
+                        Download Free Checklist
+                    </button>
+                    
+                    <p class="text-xs text-gray-500 text-center mt-4">24-page PDF • Updated Feb 2026</p>
+                </div>
+
+                <!-- Resource 2: Kubernetes Best Practices Guide -->
+                <div class="bg-gradient-to-br from-blue-primary to-emerald-primary text-white rounded-2xl p-8 shadow-xl transform lg:scale-105">
+                    <div class="w-16 h-16 bg-white/20 backdrop-blur-sm rounded-xl flex items-center justify-center mb-6">
+                        <i class="fab fa-docker text-white text-2xl"></i>
+                    </div>
+                    
+                    <div class="absolute top-4 right-4 bg-yellow-400 text-navy text-xs font-bold px-3 py-1 rounded-full">
+                        MOST POPULAR
+                    </div>
+                    
+                    <h3 class="text-2xl font-bold mb-4">Kubernetes Production Guide</h3>
+                    
+                    <p class="text-gray-100 mb-6 leading-relaxed">
+                        Production-hardened Kubernetes patterns for startups. Resource limits, autoscaling, rolling deployments, monitoring, security policies, and multi-tenancy strategies.
+                    </p>
+                    
+                    <ul class="space-y-2 mb-8 text-sm">
+                        <li class="flex items-start"><i class="fas fa-check mt-1 mr-2"></i><span>Production-grade manifests included</span></li>
+                        <li class="flex items-start"><i class="fas fa-check mt-1 mr-2"></i><span>Security best practices & policies</span></li>
+                        <li class="flex items-start"><i class="fas fa-check mt-1 mr-2"></i><span>Cost optimization strategies</span></li>
+                        <li class="flex items-start"><i class="fas fa-check mt-1 mr-2"></i><span>Troubleshooting playbook</span></li>
+                    </ul>
+                    
+                    <button onclick="openDownloadModal('k8s-guide')" class="w-full px-6 py-3 bg-white text-blue-primary font-semibold rounded-lg hover:bg-gray-100 transition-colors">
+                        Download Free Guide
+                    </button>
+                    
+                    <p class="text-xs opacity-90 text-center mt-4">42-page PDF + YAML templates • Updated Feb 2026</p>
+                </div>
+
+                <!-- Resource 3: Cloud Cost Optimization Template -->
+                <div class="bg-white rounded-2xl p-8 shadow-lg hover:shadow-xl transition-shadow duration-300 border border-gray-100">
+                    <div class="w-16 h-16 bg-gradient-to-br from-yellow-500 to-orange-500 rounded-xl flex items-center justify-center mb-6">
+                        <i class="fas fa-chart-line text-white text-2xl"></i>
+                    </div>
+                    
+                    <h3 class="text-2xl font-bold text-navy mb-4">Cloud Cost Optimization Kit</h3>
+                    
+                    <p class="text-gray-600 mb-6 leading-relaxed">
+                        Spreadsheet templates and scripts for identifying AWS/GCP/Azure waste. Rightsizing recommendations, reserved instance analysis, and Spot instance migration guides.
+                    </p>
+                    
+                    <ul class="space-y-2 mb-8 text-sm text-gray-700">
+                        <li class="flex items-start"><i class="fas fa-check text-emerald-primary mt-1 mr-2"></i><span>Excel/Google Sheets cost analyzer</span></li>
+                        <li class="flex items-start"><i class="fas fa-check text-emerald-primary mt-1 mr-2"></i><span>Python scripts for data extraction</span></li>
+                        <li class="flex items-start"><i class="fas fa-check text-emerald-primary mt-1 mr-2"></i><span>Savings opportunity calculator</span></li>
+                        <li class="flex items-start"><i class="fas fa-check text-emerald-primary mt-1 mr-2"></i><span>Executive budget dashboard</span></li>
+                    </ul>
+                    
+                    <button onclick="openDownloadModal('cost-kit')" class="w-full px-6 py-3 bg-navy text-white font-semibold rounded-lg hover:bg-navy-light transition-colors">
+                        Download Free Kit
+                    </button>
+                    
+                    <p class="text-xs text-gray-500 text-center mt-4">Templates + scripts • Updated Feb 2026</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Download Modal -->
+    <div id="download-modal" class="fixed inset-0 bg-black/60 backdrop-blur-sm z-50 hidden items-center justify-center p-4">
+        <div class="bg-white rounded-2xl max-w-md w-full p-8 shadow-2xl">
+            <div class="flex justify-between items-center mb-6">
+                <h3 class="text-2xl font-bold text-navy">Get Your Free Resource</h3>
+                <button onclick="closeDownloadModal()" class="text-gray-400 hover:text-gray-600">
+                    <i class="fas fa-times text-2xl"></i>
+                </button>
+            </div>
+            
+            <form id="lead-magnet-form" class="space-y-4">
+                <div>
+                    <label class="block text-sm font-semibold text-navy mb-2">Full Name *</label>
+                    <input type="text" name="name" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-primary focus:border-transparent">
+                </div>
+                
+                <div>
+                    <label class="block text-sm font-semibold text-navy mb-2">Work Email *</label>
+                    <input type="email" name="email" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-primary focus:border-transparent">
+                </div>
+                
+                <div>
+                    <label class="block text-sm font-semibold text-navy mb-2">Company</label>
+                    <input type="text" name="company" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-primary focus:border-transparent">
+                </div>
+                
+                <input type="hidden" name="resource" id="resource-type">
+                
+                <div class="flex items-start space-x-2 text-sm text-gray-600">
+                    <input type="checkbox" name="opt_in" id="opt-in" class="mt-1">
+                    <label for="opt-in">I'd like to receive DevOps tips and infrastructure guides (no spam, unsubscribe anytime)</label>
+                </div>
+                
+                <button type="submit" class="w-full px-6 py-4 bg-gradient-to-r from-blue-primary to-emerald-primary text-white font-bold rounded-lg hover:scale-105 transition-transform duration-300">
+                    Download Now
+                </button>
+                
+                <p class="text-xs text-gray-500 text-center">We respect your privacy. No spam, ever.</p>
+            </form>
+        </div>
+    </div>
+
+    <!-- CTA Section -->
+    <section class="py-20 bg-gradient-to-br from-navy via-blue-900 to-navy-light text-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-4xl lg:text-5xl font-bold mb-6">Need Help Implementing These?</h2>
+            <p class="text-xl text-gray-300 mb-8">
+                Our team can audit your infrastructure, implement best practices, and operate your production systems 24/7.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="audit.html" class="inline-flex items-center justify-center px-8 py-4 bg-gradient-to-r from-emerald-primary to-blue-primary text-white font-bold rounded-lg hover:scale-105 transition-transform duration-300 shadow-xl">
+                    Get Free Infrastructure Audit <i class="fas fa-arrow-right ml-2"></i>
+                </a>
+                <a href="contact.html" class="inline-flex items-center justify-center px-8 py-4 bg-white/10 backdrop-blur-sm text-white font-semibold rounded-lg hover:bg-white/20 transition-colors duration-300 border border-white/20">
+                    Talk to an Expert <i class="fas fa-comments ml-2"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-navy text-gray-300 py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
+                <div>
+                    <div class="flex items-center space-x-2 mb-6">
+                        <div class="w-10 h-10 bg-gradient-to-br from-blue-primary to-emerald-primary rounded-lg flex items-center justify-center">
+                            <i class="fas fa-cube text-white text-xl"></i>
+                        </div>
+                        <span class="text-2xl font-bold text-white">InfraEdge</span>
+                    </div>
+                    <p class="text-sm mb-6">Infrastructure engineering for startups scaling from Seed to Series B.</p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors"><i class="fab fa-linkedin text-xl"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors"><i class="fab fa-github text-xl"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors"><i class="fab fa-twitter text-xl"></i></a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h3 class="text-white font-semibold mb-4">Services</h3>
+                    <ul class="space-y-3 text-sm">
+                        <li><a href="audit.html" class="hover:text-white transition-colors">Infrastructure Audit</a></li>
+                        <li><a href="services.html#devops-setup" class="hover:text-white transition-colors">DevOps Setup</a></li>
+                        <li><a href="managed-devops.html" class="hover:text-white transition-colors">Managed DevOps</a></li>
+                        <li><a href="services.html#devsecops" class="hover:text-white transition-colors">DevSecOps</a></li>
+                        <li><a href="services.html#cost-optimization" class="hover:text-white transition-colors">Cloud Cost Optimization</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="text-white font-semibold mb-4">Resources</h3>
+                    <ul class="space-y-3 text-sm">
+                        <li><a href="lead-magnet.html" class="hover:text-white transition-colors">Free Resources</a></li>
+                        <li><a href="case-studies.html" class="hover:text-white transition-colors">Case Studies</a></li>
+                        <li><a href="faq.html" class="hover:text-white transition-colors">FAQ</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="text-white font-semibold mb-4">Company</h3>
+                    <ul class="space-y-3 text-sm">
+                        <li><a href="about.html" class="hover:text-white transition-colors">About</a></li>
+                        <li><a href="contact.html" class="hover:text-white transition-colors">Contact</a></li>
+                        <li class="pt-2"><a href="mailto:support@infraedge.io" class="text-blue-primary hover:text-emerald-primary transition-colors">support@infraedge.io</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-700 pt-8 text-sm text-center text-gray-400">
+                <p>&copy; 2026 InfraEdge. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script>
+        let currentResource = '';
+
+        function openDownloadModal(resourceType) {
+            currentResource = resourceType;
+            document.getElementById('resource-type').value = resourceType;
+            document.getElementById('download-modal').classList.remove('hidden');
+            document.getElementById('download-modal').classList.add('flex');
+        }
+
+        function closeDownloadModal() {
+            document.getElementById('download-modal').classList.add('hidden');
+            document.getElementById('download-modal').classList.remove('flex');
+        }
+
+        document.getElementById('lead-magnet-form').addEventListener('submit', async function(e) {
+            e.preventDefault();
+            
+            const formData = new FormData(e.target);
+            const data = {
+                full_name: formData.get('name'),
+                company_name: formData.get('company'),
+                email: formData.get('email'),
+                opt_in: formData.get('opt_in') === 'on',
+                source_page: 'Lead Magnet',
+                lead_type: 'Resource Download: ' + currentResource,
+                status: 'New',
+                notes: 'Downloaded resource: ' + currentResource
+            };
+
+            try {
+                const response = await fetch('tables/leads', {
+                    method: 'POST',
+                    headers: {'Content-Type': 'application/json'},
+                    body: JSON.stringify(data)
+                });
+
+                if (response.ok) {
+                    alert('Thank you! Check your email for the download link.');
+                    closeDownloadModal();
+                    e.target.reset();
+                    // In production, trigger actual file download here
+                } else {
+                    throw new Error('Submission failed');
+                }
+            } catch (error) {
+                alert('Something went wrong. Please try again or email us.');
+            }
+        });
+    </script>
+</body>
+</html>
